@@ -9,7 +9,7 @@ By Richie de Haan · December 2026
 ## Links
 - Flourish table, "find your country": https://public.flourish.studio/visualisation/31243425/
 - Flourish line chart, projections for Iceland, France, Switzerland and the Netherlands: https://public.flourish.studio/visualisation/31243840/
-- Article: [link]
+- Article: https://richiedehaan.nl/portfolio/parity-clock/
 - Interactive explorer: [link]
 - 20-second video: [link]
 
