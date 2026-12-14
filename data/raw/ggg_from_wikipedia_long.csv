@@ -1,0 +1,2984 @@
+country,region,year,score_raw
+Afghanistan,South Asia,2025,
+Albania,Europe,2025,0.763
+Algeria,Africa,2025,0.614
+Angola,Africa,2025,0.668
+Argentina,South America,2025,0.762
+Armenia,West Asia,2025,0.731
+Australia,Oceania,2025,0.792
+Austria,Europe,2025,0.735
+Azerbaijan,West Asia,2025,0.688
+Bahamas,Central America,2025,
+Bahrain,West Asia,2025,0.684
+Bangladesh,South Asia,2025,0.775
+Barbados,Central America,2025,0.786
+Belarus,Europe,2025,0.736
+Belgium,Europe,2025,0.773
+Belize,Central America,2025,0.702
+Benin,Africa,2025,0.676
+Bhutan,South Asia,2025,0.663
+Bolivia,South America,2025,0.747
+Bosnia and Herzegovina,Europe,2025,0.717
+Botswana,Africa,2025,0.731
+Brazil,South America,2025,0.72
+Brunei Darussalam,Southeast Asia,2025,0.681
+Bulgaria,Europe,2025,0.706
+Burkina Faso,Africa,2025,0.659
+Burundi,Africa,2025,0.756
+Cambodia,Southeast Asia,2025,0.682
+Cameroon,Africa,2025,0.697
+Canada,North America,2025,0.767
+Cape Verde,Africa,2025,0.769
+Chad,Africa,2025,0.571
+Chile,South America,2025,0.777
+China,East Asia,2025,0.686
+Colombia,South America,2025,0.758
+Comoros,Africa,2025,0.672
+Costa Rica,Central America,2025,0.786
+Côte d'Ivoire,Africa,2025,0.647
+Croatia,Europe,2025,0.728
+Cuba,Central America,2025,
+Cyprus,West Asia,2025,0.706
+Czech Republic,Europe,2025,0.686
+Democratic Republic of the Congo,Africa,2025,0.601
+Denmark,Europe,2025,0.791
+Dominican Republic,Central America,2025,0.73
+Ecuador,South America,2025,0.774
+Egypt,Africa,2025,0.625
+El Salvador,Central America,2025,0.709
+Estonia,Europe,2025,0.799
+Eswatini,Africa,2025,0.748
+Ethiopia,Africa,2025,0.71
+Fiji,Oceania,2025,0.647
+Finland,Europe,2025,0.879
+France,Europe,2025,0.765
+"Gambia, The",Africa,2025,0.674
+Georgia,West Asia,2025,0.729
+Germany,Europe,2025,0.803
+Ghana,Africa,2025,0.703
+Greece,Europe,2025,0.709
+Guatemala,Central America,2025,0.706
+Guinea,Africa,2025,0.595
+Guyana,South America,2025,0.768
+Honduras,Central America,2025,0.727
+Hungary,Europe,2025,0.684
+Iceland,Europe,2025,0.926
+India,South Asia,2025,0.644
+Indonesia,Southeast Asia,2025,0.692
+Iran,West Asia,2025,0.583
+Iraq,West Asia,2025,
+Ireland,Europe,2025,0.801
+Israel,West Asia,2025,0.709
+Italy,Europe,2025,0.704
+Jamaica,Central America,2025,0.762
+Japan,East Asia,2025,0.666
+Jordan,West Asia,2025,0.655
+Kazakhstan,Central Asia,2025,0.698
+Kenya,Africa,2025,0.689
+"Korea, Rep.",East Asia,2025,0.687
+Kuwait,West Asia,2025,0.646
+Kyrgyz Republic,Central Asia,2025,0.696
+Laos,Southeast Asia,2025,0.692
+Latvia,Europe,2025,0.778
+Lebanon,West Asia,2025,0.632
+Lesotho,Africa,2025,0.688
+Liberia,Africa,2025,0.76
+Lithuania,Europe,2025,0.783
+Luxembourg,Europe,2025,0.745
+North Macedonia,Europe,2025,0.699
+Madagascar,Africa,2025,0.734
+Malawi,Africa,2025,
+Malaysia,Southeast Asia,2025,0.681
+Maldives,South Asia,2025,0.626
+Mali,Africa,2025,0.617
+Malta,Europe,2025,0.727
+Mauritania,Africa,2025,
+Mauritius,Africa,2025,0.677
+Mexico,North America,2025,0.776
+Moldova,Europe,2025,0.813
+Mongolia,East Asia,2025,0.728
+Montenegro,Europe,2025,0.705
+Morocco,Africa,2025,0.628
+Mozambique,Africa,2025,0.738
+Myanmar,Southeast Asia,2025,
+Namibia,Africa,2025,0.811
+Nepal,South Asia,2025,0.648
+Netherlands,Europe,2025,0.756
+New Zealand,Oceania,2025,0.827
+Nicaragua,Central America,2025,0.783
+Niger,Africa,2025,0.613
+Nigeria,Africa,2025,0.649
+Norway,Europe,2025,0.863
+Oman,West Asia,2025,0.637
+Pakistan,South Asia,2025,0.567
+Panama,Central America,2025,0.741
+Papua New Guinea,Oceania,2025,0.638
+Paraguay,South America,2025,0.703
+Peru,South America,2025,0.735
+Philippines,Southeast Asia,2025,0.781
+Poland,Europe,2025,0.75
+Portugal,Europe,2025,0.767
+Qatar,West Asia,2025,
+Romania,Europe,2025,0.697
+Russia,Europe,2025,
+Rwanda,Africa,2025,0.762
+Saudi Arabia,West Asia,2025,0.643
+Senegal,Africa,2025,0.67
+Serbia,Europe,2025,0.774
+Sierra Leone,Africa,2025,0.677
+Singapore,Southeast Asia,2025,0.748
+Slovakia,Europe,2025,0.723
+Slovenia,Europe,2025,0.77
+South Africa,Africa,2025,0.767
+Spain,Europe,2025,0.797
+Sri Lanka,South Asia,2025,0.645
+Suriname,South America,2025,0.738
+Sweden,Europe,2025,0.817
+Switzerland,Europe,2025,0.785
+Syria,West Asia,2025,
+Tajikistan,Central Asia,2025,0.646
+Tanzania,Africa,2025,0.736
+Thailand,Southeast Asia,2025,0.728
+Timor-Leste,Southeast Asia,2025,0.704
+Togo,Africa,2025,0.657
+Trinidad and Tobago,Central America,2025,0.772
+Tunisia,Africa,2025,0.654
+Turkey,West Asia,2025,0.633
+Uganda,Africa,2025,0.707
+Ukraine,Europe,2025,0.73
+United Arab Emirates,West Asia,2025,0.724
+United Kingdom,Europe,2025,0.838
+United States,North America,2025,0.756
+Uruguay,South America,2025,0.72
+Vanuatu,Oceania,2025,0.679
+Venezuela,South America,2025,
+Vietnam,Southeast Asia,2025,0.713
+Yemen,West Asia,2025,
+Zambia,Africa,2025,0.707
+Zimbabwe,Africa,2025,0.747
+Afghanistan,South Asia,2024,
+Albania,Europe,2024,0.78
+Algeria,Africa,2024,0.612
+Angola,Africa,2024,0.668
+Argentina,South America,2024,0.772
+Armenia,West Asia,2024,0.721
+Australia,Oceania,2024,0.78
+Austria,Europe,2024,0.743
+Azerbaijan,West Asia,2024,0.685
+Bahamas,Central America,2024,
+Bahrain,West Asia,2024,0.666
+Bangladesh,South Asia,2024,0.689
+Barbados,Central America,2024,0.773
+Belarus,Europe,2024,0.733
+Belgium,Europe,2024,0.793
+Belize,Central America,2024,0.696
+Benin,Africa,2024,0.629
+Bhutan,South Asia,2024,0.651
+Bolivia,South America,2024,0.746
+Bosnia and Herzegovina,Europe,2024,0.71
+Botswana,Africa,2024,0.73
+Brazil,South America,2024,0.716
+Brunei Darussalam,Southeast Asia,2024,0.684
+Bulgaria,Europe,2024,0.723
+Burkina Faso,Africa,2024,0.661
+Burundi,Africa,2024,0.757
+Cambodia,Southeast Asia,2024,0.685
+Cameroon,Africa,2024,0.693
+Canada,North America,2024,0.761
+Cape Verde,Africa,2024,0.755
+Chad,Africa,2024,0.576
+Chile,South America,2024,0.781
+China,East Asia,2024,0.684
+Colombia,South America,2024,0.745
+Comoros,Africa,2024,0.663
+Costa Rica,Central America,2024,0.785
+Côte d'Ivoire,Africa,2024,
+Croatia,Europe,2024,0.723
+Cuba,Central America,2024,
+Cyprus,West Asia,2024,0.705
+Czech Republic,Europe,2024,0.684
+Democratic Republic of the Congo,Africa,2024,0.609
+Denmark,Europe,2024,0.789
+Dominican Republic,Central America,2024,0.706
+Ecuador,South America,2024,0.788
+Egypt,Africa,2024,0.629
+El Salvador,Central America,2024,0.695
+Estonia,Europe,2024,0.774
+Eswatini,Africa,2024,0.744
+Ethiopia,Africa,2024,0.709
+Fiji,Oceania,2024,0.642
+Finland,Europe,2024,0.875
+France,Europe,2024,0.781
+"Gambia, The",Africa,2024,0.679
+Georgia,West Asia,2024,0.716
+Germany,Europe,2024,0.81
+Ghana,Africa,2024,0.701
+Greece,Europe,2024,0.714
+Guatemala,Central America,2024,0.697
+Guinea,Africa,2024,0.601
+Guyana,South America,2024,0.765
+Honduras,Central America,2024,0.726
+Hungary,Europe,2024,0.686
+Iceland,Europe,2024,0.935
+India,South Asia,2024,0.641
+Indonesia,Southeast Asia,2024,0.686
+Iran,West Asia,2024,0.579
+Iraq,West Asia,2024,
+Ireland,Europe,2024,0.802
+Israel,West Asia,2024,0.699
+Italy,Europe,2024,0.703
+Jamaica,Central America,2024,0.655
+Japan,East Asia,2024,0.758
+Jordan,West Asia,2024,0.663
+Kazakhstan,Central Asia,2024,0.652
+Kenya,Africa,2024,0.71
+"Korea, Rep.",East Asia,2024,0.712
+Kuwait,West Asia,2024,0.636
+Kyrgyz Republic,Central Asia,2024,0.7
+Laos,Southeast Asia,2024,0.7
+Latvia,Europe,2024,0.773
+Lebanon,West Asia,2024,0.632
+Lesotho,Africa,2024,0.691
+Liberia,Africa,2024,0.754
+Lithuania,Europe,2024,0.793
+Luxembourg,Europe,2024,0.744
+North Macedonia,Europe,2024,0.727
+Madagascar,Africa,2024,0.72
+Malawi,Africa,2024,
+Malaysia,Southeast Asia,2024,0.668
+Maldives,South Asia,2024,0.633
+Mali,Africa,2024,0.604
+Malta,Europe,2024,0.723
+Mauritania,Africa,2024,
+Mauritius,Africa,2024,0.683
+Mexico,North America,2024,0.768
+Moldova,Europe,2024,0.791
+Mongolia,East Asia,2024,0.705
+Montenegro,Europe,2024,0.718
+Morocco,Africa,2024,0.628
+Mozambique,Africa,2024,0.776
+Myanmar,Southeast Asia,2024,
+Namibia,Africa,2024,0.805
+Nepal,South Asia,2024,0.664
+Netherlands,Europe,2024,0.775
+New Zealand,Oceania,2024,0.835
+Nicaragua,Central America,2024,0.811
+Niger,Africa,2024,0.628
+Nigeria,Africa,2024,0.65
+Norway,Europe,2024,0.875
+Oman,West Asia,2024,0.628
+Pakistan,South Asia,2024,0.57
+Panama,Central America,2024,0.742
+Papua New Guinea,Oceania,2024,
+Paraguay,South America,2024,0.707
+Peru,South America,2024,0.755
+Philippines,Southeast Asia,2024,0.779
+Poland,Europe,2024,0.74
+Portugal,Europe,2024,0.787
+Qatar,West Asia,2024,0.64
+Romania,Europe,2024,0.717
+Russia,Europe,2024,
+Rwanda,Africa,2024,0.757
+Saudi Arabia,West Asia,2024,0.647
+Senegal,Africa,2024,0.679
+Serbia,Europe,2024,0.779
+Sierra Leone,Africa,2024,0.708
+Singapore,Southeast Asia,2024,0.744
+Slovakia,Europe,2024,0.731
+Slovenia,Europe,2024,0.766
+South Africa,Africa,2024,0.785
+Spain,Europe,2024,0.797
+Sri Lanka,South Asia,2024,0.653
+Suriname,South America,2024,0.739
+Sweden,Europe,2024,0.816
+Switzerland,Europe,2024,0.785
+Syria,West Asia,2024,
+Tajikistan,Central Asia,2024,0.673
+Tanzania,Africa,2024,0.734
+Thailand,Southeast Asia,2024,0.72
+Timor-Leste,Southeast Asia,2024,0.704
+Togo,Africa,2024,0.71
+Trinidad and Tobago,Central America,2024,
+Tunisia,Africa,2024,0.668
+Turkey,West Asia,2024,0.645
+Uganda,Africa,2024,0.706
+Ukraine,Europe,2024,0.722
+United Arab Emirates,West Asia,2024,0.713
+United Kingdom,Europe,2024,0.789
+United States,North America,2024,0.747
+Uruguay,South America,2024,0.715
+Vanuatu,Oceania,2024,0.673
+Venezuela,South America,2024,
+Vietnam,Southeast Asia,2024,0.715
+Yemen,West Asia,2024,
+Zambia,Africa,2024,0.697
+Zimbabwe,Africa,2024,0.74
+Afghanistan,South Asia,2023,0.405
+Albania,Europe,2023,0.791
+Algeria,Africa,2023,0.573
+Angola,Africa,2023,0.656
+Argentina,South America,2023,0.762
+Armenia,West Asia,2023,0.721
+Australia,Oceania,2023,0.778
+Austria,Europe,2023,0.74
+Azerbaijan,West Asia,2023,0.692
+Bahamas,Central America,2023,
+Bahrain,West Asia,2023,0.666
+Bangladesh,South Asia,2023,0.722
+Barbados,Central America,2023,0.769
+Belarus,Europe,2023,0.752
+Belgium,Europe,2023,0.796
+Belize,Central America,2023,0.696
+Benin,Africa,2023,0.616
+Bhutan,South Asia,2023,0.682
+Bolivia,South America,2023,0.73
+Bosnia and Herzegovina,Europe,2023,0.698
+Botswana,Africa,2023,0.719
+Brazil,South America,2023,0.726
+Brunei Darussalam,Southeast Asia,2023,0.693
+Bulgaria,Europe,2023,0.715
+Burkina Faso,Africa,2023,0.676
+Burundi,Africa,2023,0.763
+Cambodia,Southeast Asia,2023,0.695
+Cameroon,Africa,2023,0.693
+Canada,North America,2023,0.77
+Cape Verde,Africa,2023,0.761
+Chad,Africa,2023,0.57
+Chile,South America,2023,0.777
+China,East Asia,2023,0.678
+Colombia,South America,2023,0.751
+Comoros,Africa,2023,0.664
+Costa Rica,Central America,2023,0.793
+Côte d'Ivoire,Africa,2023,
+Croatia,Europe,2023,0.73
+Cuba,Central America,2023,
+Cyprus,West Asia,2023,0.678
+Czech Republic,Europe,2023,0.685
+Democratic Republic of the Congo,Africa,2023,0.612
+Denmark,Europe,2023,0.78
+Dominican Republic,Central America,2023,0.704
+Ecuador,South America,2023,0.737
+Egypt,Africa,2023,0.626
+El Salvador,Central America,2023,0.714
+Estonia,Europe,2023,0.782
+Eswatini,Africa,2023,0.745
+Ethiopia,Africa,2023,0.711
+Fiji,Oceania,2023,0.65
+Finland,Europe,2023,0.863
+France,Europe,2023,0.756
+"Gambia, The",Africa,2023,0.651
+Georgia,West Asia,2023,0.708
+Germany,Europe,2023,0.815
+Ghana,Africa,2023,0.688
+Greece,Europe,2023,0.693
+Guatemala,Central America,2023,0.659
+Guinea,Africa,2023,0.617
+Guyana,South America,2023,
+Honduras,Central America,2023,0.735
+Hungary,Europe,2023,0.689
+Iceland,Europe,2023,0.912
+India,South Asia,2023,0.643
+Indonesia,Southeast Asia,2023,0.697
+Iran,West Asia,2023,0.575
+Iraq,West Asia,2023,
+Ireland,Europe,2023,0.795
+Israel,West Asia,2023,0.701
+Italy,Europe,2023,0.705
+Jamaica,Central America,2023,0.65
+Japan,East Asia,2023,0.779
+Jordan,West Asia,2023,0.647
+Kazakhstan,Central Asia,2023,0.646
+Kenya,Africa,2023,0.721
+"Korea, Rep.",East Asia,2023,0.708
+Kuwait,West Asia,2023,0.651
+Kyrgyz Republic,Central Asia,2023,0.7
+Laos,Southeast Asia,2023,0.733
+Latvia,Europe,2023,0.794
+Lebanon,West Asia,2023,0.628
+Lesotho,Africa,2023,0.702
+Liberia,Africa,2023,0.76
+Lithuania,Europe,2023,0.8
+Luxembourg,Europe,2023,0.747
+North Macedonia,Europe,2023,0.711
+Madagascar,Africa,2023,0.737
+Malawi,Africa,2023,0.676
+Malaysia,Southeast Asia,2023,0.682
+Maldives,South Asia,2023,0.649
+Mali,Africa,2023,0.605
+Malta,Europe,2023,0.713
+Mauritania,Africa,2023,
+Mauritius,Africa,2023,0.689
+Mexico,North America,2023,0.765
+Moldova,Europe,2023,0.788
+Mongolia,East Asia,2023,0.704
+Montenegro,Europe,2023,0.714
+Morocco,Africa,2023,0.621
+Mozambique,Africa,2023,0.778
+Myanmar,Southeast Asia,2023,0.65
+Namibia,Africa,2023,0.802
+Nepal,South Asia,2023,0.659
+Netherlands,Europe,2023,0.777
+New Zealand,Oceania,2023,0.856
+Nicaragua,Central America,2023,0.811
+Niger,Africa,2023,0.622
+Nigeria,Africa,2023,0.637
+Norway,Europe,2023,0.879
+Oman,West Asia,2023,0.614
+Pakistan,South Asia,2023,0.575
+Panama,Central America,2023,0.724
+Papua New Guinea,Oceania,2023,
+Paraguay,South America,2023,0.695
+Peru,South America,2023,0.764
+Philippines,Southeast Asia,2023,0.791
+Poland,Europe,2023,0.722
+Portugal,Europe,2023,0.765
+Qatar,West Asia,2023,0.627
+Romania,Europe,2023,0.697
+Russia,Europe,2023,
+Rwanda,Africa,2023,0.794
+Saudi Arabia,West Asia,2023,0.637
+Senegal,Africa,2023,0.68
+Serbia,Europe,2023,0.76
+Sierra Leone,Africa,2023,0.667
+Singapore,Southeast Asia,2023,0.739
+Slovakia,Europe,2023,0.72
+Slovenia,Europe,2023,0.773
+South Africa,Africa,2023,0.787
+Spain,Europe,2023,0.791
+Sri Lanka,South Asia,2023,0.663
+Suriname,South America,2023,0.736
+Sweden,Europe,2023,0.815
+Switzerland,Europe,2023,0.783
+Syria,West Asia,2023,
+Tajikistan,Central Asia,2023,0.672
+Tanzania,Africa,2023,0.74
+Thailand,Southeast Asia,2023,0.711
+Timor-Leste,Southeast Asia,2023,0.693
+Togo,Africa,2023,0.696
+Trinidad and Tobago,Central America,2023,
+Tunisia,Africa,2023,0.642
+Turkey,West Asia,2023,0.638
+Uganda,Africa,2023,0.706
+Ukraine,Europe,2023,0.714
+United Arab Emirates,West Asia,2023,0.712
+United Kingdom,Europe,2023,0.792
+United States,North America,2023,0.748
+Uruguay,South America,2023,0.714
+Vanuatu,Oceania,2023,0.678
+Venezuela,South America,2023,
+Vietnam,Southeast Asia,2023,0.711
+Yemen,West Asia,2023,
+Zambia,Africa,2023,0.699
+Zimbabwe,Africa,2023,0.746
+Afghanistan,South Asia,2022,0.435
+Albania,Europe,2022,0.787
+Algeria,Africa,2022,0.602
+Angola,Africa,2022,0.638
+Argentina,South America,2022,0.756
+Armenia,West Asia,2022,0.698
+Australia,Oceania,2022,0.738
+Austria,Europe,2022,0.781
+Azerbaijan,West Asia,2022,0.687
+Bahamas,Central America,2022,
+Bahrain,West Asia,2022,0.632
+Bangladesh,South Asia,2022,0.714
+Barbados,Central America,2022,0.765
+Belarus,Europe,2022,0.75
+Belgium,Europe,2022,0.793
+Belize,Central America,2022,0.695
+Benin,Africa,2022,0.612
+Bhutan,South Asia,2022,0.637
+Bolivia,South America,2022,0.734
+Bosnia and Herzegovina,Europe,2022,0.71
+Botswana,Africa,2022,0.719
+Brazil,South America,2022,0.696
+Brunei Darussalam,Southeast Asia,2022,0.68
+Bulgaria,Europe,2022,0.74
+Burkina Faso,Africa,2022,0.659
+Burundi,Africa,2022,0.777
+Cambodia,Southeast Asia,2022,0.69
+Cameroon,Africa,2022,0.692
+Canada,North America,2022,0.772
+Cape Verde,Africa,2022,0.736
+Chad,Africa,2022,0.579
+Chile,South America,2022,0.736
+China,East Asia,2022,0.682
+Colombia,South America,2022,0.71
+Comoros,Africa,2022,0.631
+Costa Rica,Central America,2022,0.796
+Côte d'Ivoire,Africa,2022,0.632
+Croatia,Europe,2022,
+Cuba,Central America,2022,
+Cyprus,West Asia,2022,0.696
+Czech Republic,Europe,2022,0.71
+Democratic Republic of the Congo,Africa,2022,0.575
+Denmark,Europe,2022,0.764
+Dominican Republic,Central America,2022,0.703
+Ecuador,South America,2022,0.743
+Egypt,Africa,2022,0.635
+El Salvador,Central America,2022,0.727
+Estonia,Europe,2022,0.733
+Eswatini,Africa,2022,0.728
+Ethiopia,Africa,2022,0.71
+Fiji,Oceania,2022,0.676
+Finland,Europe,2022,0.86
+France,Europe,2022,0.791
+"Gambia, The",Africa,2022,0.641
+Georgia,West Asia,2022,0.731
+Germany,Europe,2022,0.801
+Ghana,Africa,2022,0.672
+Greece,Europe,2022,0.689
+Guatemala,Central America,2022,0.664
+Guinea,Africa,2022,0.647
+Guyana,South America,2022,0.752
+Honduras,Central America,2022,0.705
+Hungary,Europe,2022,0.699
+Iceland,Europe,2022,0.908
+India,South Asia,2022,0.629
+Indonesia,Southeast Asia,2022,0.697
+Iran,West Asia,2022,0.576
+Iraq,West Asia,2022,
+Ireland,Europe,2022,0.804
+Israel,West Asia,2022,0.727
+Italy,Europe,2022,0.72
+Jamaica,Central America,2022,0.749
+Japan,East Asia,2022,0.65
+Jordan,West Asia,2022,0.639
+Kazakhstan,Central Asia,2022,0.719
+Kenya,Africa,2022,0.729
+"Korea, Rep.",East Asia,2022,0.689
+Kuwait,West Asia,2022,0.632
+Kyrgyz Republic,Central Asia,2022,0.7
+Laos,Southeast Asia,2022,0.733
+Latvia,Europe,2022,0.771
+Lebanon,West Asia,2022,0.644
+Lesotho,Africa,2022,0.7
+Liberia,Africa,2022,0.709
+Lithuania,Europe,2022,0.799
+Luxembourg,Europe,2022,0.736
+North Macedonia,Europe,2022,0.716
+Madagascar,Africa,2022,0.735
+Malawi,Africa,2022,0.632
+Malaysia,Southeast Asia,2022,0.681
+Maldives,South Asia,2022,0.648
+Mali,Africa,2022,0.601
+Malta,Europe,2022,0.703
+Mauritania,Africa,2022,
+Mauritius,Africa,2022,0.679
+Mexico,North America,2022,0.764
+Moldova,Europe,2022,0.788
+Mongolia,East Asia,2022,0.715
+Montenegro,Europe,2022,0.732
+Morocco,Africa,2022,0.624
+Mozambique,Africa,2022,0.752
+Myanmar,Southeast Asia,2022,0.677
+Namibia,Africa,2022,0.807
+Nepal,South Asia,2022,0.692
+Netherlands,Europe,2022,0.767
+New Zealand,Oceania,2022,0.841
+Nicaragua,Central America,2022,0.81
+Niger,Africa,2022,0.635
+Nigeria,Africa,2022,0.639
+Norway,Europe,2022,0.845
+Oman,West Asia,2022,0.609
+Pakistan,South Asia,2022,0.564
+Panama,Central America,2022,0.743
+Papua New Guinea,Oceania,2022,
+Paraguay,South America,2022,0.707
+Peru,South America,2022,0.749
+Philippines,Southeast Asia,2022,0.783
+Poland,Europe,2022,0.709
+Portugal,Europe,2022,0.766
+Qatar,West Asia,2022,0.617
+Romania,Europe,2022,0.698
+Russia,Europe,2022,
+Rwanda,Africa,2022,0.811
+Saudi Arabia,West Asia,2022,0.636
+Senegal,Africa,2022,0.668
+Serbia,Europe,2022,0.779
+Sierra Leone,Africa,2022,0.672
+Singapore,Southeast Asia,2022,0.734
+Slovakia,Europe,2022,0.717
+Slovenia,Europe,2022,0.744
+South Africa,Africa,2022,0.782
+Spain,Europe,2022,0.788
+Sri Lanka,South Asia,2022,0.67
+Suriname,South America,2022,0.737
+Sweden,Europe,2022,0.822
+Switzerland,Europe,2022,0.795
+Syria,West Asia,2022,
+Tajikistan,Central Asia,2022,0.663
+Tanzania,Africa,2022,0.719
+Thailand,Southeast Asia,2022,0.709
+Timor-Leste,Southeast Asia,2022,0.73
+Togo,Africa,2022,0.697
+Trinidad and Tobago,Central America,2022,
+Tunisia,Africa,2022,0.643
+Turkey,West Asia,2022,0.639
+Uganda,Africa,2022,0.724
+Ukraine,Europe,2022,0.707
+United Arab Emirates,West Asia,2022,0.716
+United Kingdom,Europe,2022,0.78
+United States,North America,2022,0.769
+Uruguay,South America,2022,0.711
+Vanuatu,Oceania,2022,0.67
+Venezuela,South America,2022,
+Vietnam,Southeast Asia,2022,0.705
+Yemen,West Asia,2022,
+Zambia,Africa,2022,0.723
+Zimbabwe,Africa,2022,0.734
+Afghanistan,South Asia,2021,0.444
+Albania,Europe,2021,0.77
+Algeria,Africa,2021,0.633
+Angola,Africa,2021,0.657
+Argentina,South America,2021,0.752
+Armenia,West Asia,2021,0.673
+Australia,Oceania,2021,0.731
+Austria,Europe,2021,0.777
+Azerbaijan,West Asia,2021,0.688
+Bahamas,Central America,2021,0.725
+Bahrain,West Asia,2021,0.632
+Bangladesh,South Asia,2021,0.719
+Barbados,Central America,2021,0.769
+Belarus,Europe,2021,0.758
+Belgium,Europe,2021,0.789
+Belize,Central America,2021,0.699
+Benin,Africa,2021,0.653
+Bhutan,South Asia,2021,0.639
+Bolivia,South America,2021,0.722
+Bosnia and Herzegovina,Europe,2021,0.713
+Botswana,Africa,2021,0.716
+Brazil,South America,2021,0.695
+Brunei Darussalam,Southeast Asia,2021,0.678
+Bulgaria,Europe,2021,0.746
+Burkina Faso,Africa,2021,0.651
+Burundi,Africa,2021,0.769
+Cambodia,Southeast Asia,2021,0.685
+Cameroon,Africa,2021,0.692
+Canada,North America,2021,0.772
+Cape Verde,Africa,2021,0.716
+Chad,Africa,2021,0.593
+Chile,South America,2021,0.716
+China,East Asia,2021,0.682
+Colombia,South America,2021,0.725
+Comoros,Africa,2021,
+Costa Rica,Central America,2021,0.786
+Côte d'Ivoire,Africa,2021,0.637
+Croatia,Europe,2021,0.733
+Cuba,Central America,2021,0.746
+Cyprus,West Asia,2021,0.707
+Czech Republic,Europe,2021,0.711
+Democratic Republic of the Congo,Africa,2021,0.576
+Denmark,Europe,2021,0.768
+Dominican Republic,Central America,2021,0.699
+Ecuador,South America,2021,0.739
+Egypt,Africa,2021,0.639
+El Salvador,Central America,2021,0.738
+Estonia,Europe,2021,0.733
+Eswatini,Africa,2021,0.729
+Ethiopia,Africa,2021,0.691
+Fiji,Oceania,2021,0.674
+Finland,Europe,2021,0.861
+France,Europe,2021,0.784
+"Gambia, The",Africa,2021,0.644
+Georgia,West Asia,2021,0.732
+Germany,Europe,2021,0.796
+Ghana,Africa,2021,0.666
+Greece,Europe,2021,0.689
+Guatemala,Central America,2021,0.655
+Guinea,Africa,2021,0.66
+Guyana,South America,2021,0.728
+Honduras,Central America,2021,0.716
+Hungary,Europe,2021,0.688
+Iceland,Europe,2021,0.892
+India,South Asia,2021,0.625
+Indonesia,Southeast Asia,2021,0.688
+Iran,West Asia,2021,0.582
+Iraq,West Asia,2021,0.535
+Ireland,Europe,2021,0.8
+Israel,West Asia,2021,0.724
+Italy,Europe,2021,0.721
+Jamaica,Central America,2021,0.741
+Japan,East Asia,2021,0.656
+Jordan,West Asia,2021,0.683
+Kazakhstan,Central Asia,2021,0.71
+Kenya,Africa,2021,0.692
+"Korea, Rep.",East Asia,2021,0.687
+Kuwait,West Asia,2021,0.621
+Kyrgyz Republic,Central Asia,2021,0.681
+Laos,Southeast Asia,2021,0.75
+Latvia,Europe,2021,0.778
+Lebanon,West Asia,2021,0.638
+Lesotho,Africa,2021,0.698
+Liberia,Africa,2021,0.693
+Lithuania,Europe,2021,0.804
+Luxembourg,Europe,2021,0.726
+North Macedonia,Europe,2021,0.715
+Madagascar,Africa,2021,0.725
+Malawi,Africa,2021,0.671
+Malaysia,Southeast Asia,2021,0.676
+Maldives,South Asia,2021,0.642
+Mali,Africa,2021,0.591
+Malta,Europe,2021,0.703
+Mauritania,Africa,2021,0.606
+Mauritius,Africa,2021,0.679
+Mexico,North America,2021,0.757
+Moldova,Europe,2021,0.768
+Mongolia,East Asia,2021,0.716
+Montenegro,Europe,2021,0.732
+Morocco,Africa,2021,0.612
+Mozambique,Africa,2021,0.758
+Myanmar,Southeast Asia,2021,0.681
+Namibia,Africa,2021,0.809
+Nepal,South Asia,2021,0.683
+Netherlands,Europe,2021,0.762
+New Zealand,Oceania,2021,0.84
+Nicaragua,Central America,2021,0.796
+Niger,Africa,2021,0.629
+Nigeria,Africa,2021,0.627
+Norway,Europe,2021,0.849
+Oman,West Asia,2021,0.608
+Pakistan,South Asia,2021,0.556
+Panama,Central America,2021,0.737
+Papua New Guinea,Oceania,2021,0.635
+Paraguay,South America,2021,0.702
+Peru,South America,2021,0.721
+Philippines,Southeast Asia,2021,0.784
+Poland,Europe,2021,0.713
+Portugal,Europe,2021,0.775
+Qatar,West Asia,2021,0.624
+Romania,Europe,2021,0.7
+Russia,Europe,2021,0.708
+Rwanda,Africa,2021,0.805
+Saudi Arabia,West Asia,2021,0.603
+Senegal,Africa,2021,0.684
+Serbia,Europe,2021,0.78
+Sierra Leone,Africa,2021,0.655
+Singapore,Southeast Asia,2021,0.727
+Slovakia,Europe,2021,0.712
+Slovenia,Europe,2021,0.741
+South Africa,Africa,2021,0.781
+Spain,Europe,2021,0.788
+Sri Lanka,South Asia,2021,0.67
+Suriname,South America,2021,0.729
+Sweden,Europe,2021,0.823
+Switzerland,Europe,2021,0.798
+Syria,West Asia,2021,0.568
+Tajikistan,Central Asia,2021,0.65
+Tanzania,Africa,2021,0.707
+Thailand,Southeast Asia,2021,0.71
+Timor-Leste,Southeast Asia,2021,0.72
+Togo,Africa,2021,0.683
+Trinidad and Tobago,Central America,2021,0.749
+Tunisia,Africa,2021,0.649
+Turkey,West Asia,2021,0.638
+Uganda,Africa,2021,0.717
+Ukraine,Europe,2021,0.714
+United Arab Emirates,West Asia,2021,0.716
+United Kingdom,Europe,2021,0.775
+United States,North America,2021,0.763
+Uruguay,South America,2021,0.702
+Vanuatu,Oceania,2021,0.625
+Venezuela,South America,2021,0.699
+Vietnam,Southeast Asia,2021,0.701
+Yemen,West Asia,2021,0.492
+Zambia,Africa,2021,0.726
+Zimbabwe,Africa,2021,0.732
+Afghanistan,South Asia,2020,
+Albania,Europe,2020,0.769
+Algeria,Africa,2020,0.634
+Angola,Africa,2020,0.66
+Argentina,South America,2020,0.746
+Armenia,West Asia,2020,0.684
+Australia,Oceania,2020,0.731
+Austria,Europe,2020,0.744
+Azerbaijan,West Asia,2020,0.687
+Bahamas,Central America,2020,0.72
+Bahrain,West Asia,2020,0.629
+Bangladesh,South Asia,2020,0.726
+Barbados,Central America,2020,0.749
+Belarus,Europe,2020,0.746
+Belgium,Europe,2020,0.75
+Belize,Central America,2020,0.671
+Benin,Africa,2020,0.658
+Bhutan,South Asia,2020,0.635
+Bolivia,South America,2020,0.734
+Bosnia and Herzegovina,Europe,2020,
+Botswana,Africa,2020,0.709
+Brazil,South America,2020,0.691
+Brunei Darussalam,Southeast Asia,2020,0.686
+Bulgaria,Europe,2020,0.727
+Burkina Faso,Africa,2020,0.635
+Burundi,Africa,2020,0.745
+Cambodia,Southeast Asia,2020,0.694
+Cameroon,Africa,2020,0.686
+Canada,North America,2020,0.772
+Cape Verde,Africa,2020,0.725
+Chad,Africa,2020,0.596
+Chile,South America,2020,0.723
+China,East Asia,2020,0.676
+Colombia,South America,2020,0.758
+Comoros,Africa,2020,
+Costa Rica,Central America,2020,0.782
+Côte d'Ivoire,Africa,2020,0.606
+Croatia,Europe,2020,0.72
+Cuba,Central America,2020,0.746
+Cyprus,West Asia,2020,0.692
+Czech Republic,Europe,2020,0.706
+Democratic Republic of the Congo,Africa,2020,
+Denmark,Europe,2020,0.782
+Dominican Republic,Central America,2020,0.7
+Ecuador,South America,2020,0.729
+Egypt,Africa,2020,0.629
+El Salvador,Central America,2020,0.706
+Estonia,Europe,2020,0.751
+Eswatini,Africa,2020,
+Ethiopia,Africa,2020,0.705
+Fiji,Oceania,2020,0.678
+Finland,Europe,2020,0.832
+France,Europe,2020,0.781
+"Gambia, The",Africa,2020,0.628
+Georgia,West Asia,2020,0.708
+Germany,Europe,2020,0.787
+Ghana,Africa,2020,0.673
+Greece,Europe,2020,0.701
+Guatemala,Central America,2020,0.666
+Guinea,Africa,2020,0.642
+Guyana,South America,2020,
+Honduras,Central America,2020,0.722
+Hungary,Europe,2020,0.677
+Iceland,Europe,2020,0.877
+India,South Asia,2020,0.668
+Indonesia,Southeast Asia,2020,0.7
+Iran,West Asia,2020,0.584
+Iraq,West Asia,2020,
+Ireland,Europe,2020,0.798
+Israel,West Asia,2020,0.718
+Italy,Europe,2020,0.707
+Jamaica,Central America,2020,0.735
+Japan,East Asia,2020,0.652
+Jordan,West Asia,2020,0.623
+Kazakhstan,Central Asia,2020,0.71
+Kenya,Africa,2020,0.671
+"Korea, Rep.",East Asia,2020,0.672
+Kuwait,West Asia,2020,0.65
+Kyrgyz Republic,Central Asia,2020,0.689
+Laos,Southeast Asia,2020,0.731
+Latvia,Europe,2020,0.785
+Lebanon,West Asia,2020,0.599
+Lesotho,Africa,2020,0.695
+Liberia,Africa,2020,0.685
+Lithuania,Europe,2020,0.745
+Luxembourg,Europe,2020,0.725
+North Macedonia,Europe,2020,0.711
+Madagascar,Africa,2020,0.719
+Malawi,Africa,2020,0.664
+Malaysia,Southeast Asia,2020,0.677
+Maldives,South Asia,2020,0.646
+Mali,Africa,2020,0.621
+Malta,Europe,2020,0.693
+Mauritania,Africa,2020,0.614
+Mauritius,Africa,2020,0.665
+Mexico,North America,2020,0.754
+Moldova,Europe,2020,0.757
+Mongolia,East Asia,2020,0.706
+Montenegro,Europe,2020,0.71
+Morocco,Africa,2020,0.605
+Mozambique,Africa,2020,0.723
+Myanmar,Southeast Asia,2020,0.665
+Namibia,Africa,2020,0.784
+Nepal,South Asia,2020,0.68
+Netherlands,Europe,2020,0.736
+New Zealand,Oceania,2020,0.799
+Nicaragua,Central America,2020,0.804
+Niger,Africa,2020,
+Nigeria,Africa,2020,0.635
+Norway,Europe,2020,0.842
+Oman,West Asia,2020,0.602
+Pakistan,South Asia,2020,0.564
+Panama,Central America,2020,0.73
+Papua New Guinea,Oceania,2020,
+Paraguay,South America,2020,0.683
+Peru,South America,2020,0.714
+Philippines,Southeast Asia,2020,0.781
+Poland,Europe,2020,0.736
+Portugal,Europe,2020,0.744
+Qatar,West Asia,2020,0.629
+Romania,Europe,2020,0.724
+Russia,Europe,2020,0.706
+Rwanda,Africa,2020,0.791
+Saudi Arabia,West Asia,2020,0.599
+Senegal,Africa,2020,0.684
+Serbia,Europe,2020,0.736
+Sierra Leone,Africa,2020,
+Singapore,Southeast Asia,2020,0.724
+Slovakia,Europe,2020,0.718
+Slovenia,Europe,2020,0.743
+South Africa,Africa,2020,0.78
+Spain,Europe,2020,0.795
+Sri Lanka,South Asia,2020,0.68
+Suriname,South America,2020,0.707
+Sweden,Europe,2020,0.82
+Switzerland,Europe,2020,0.779
+Syria,West Asia,2020,0.567
+Tajikistan,Central Asia,2020,0.626
+Tanzania,Africa,2020,0.713
+Thailand,Southeast Asia,2020,0.708
+Timor-Leste,Southeast Asia,2020,0.662
+Togo,Africa,2020,
+Trinidad and Tobago,Central America,2020,0.756
+Tunisia,Africa,2020,0.644
+Turkey,West Asia,2020,0.635
+Uganda,Africa,2020,0.717
+Ukraine,Europe,2020,0.721
+United Arab Emirates,West Asia,2020,0.655
+United Kingdom,Europe,2020,0.767
+United States,North America,2020,0.724
+Uruguay,South America,2020,0.737
+Vanuatu,Oceania,2020,
+Venezuela,South America,2020,0.713
+Vietnam,Southeast Asia,2020,0.7
+Yemen,West Asia,2020,0.494
+Zambia,Africa,2020,0.731
+Zimbabwe,Africa,2020,0.73
+Afghanistan,South Asia,2018,
+Albania,Europe,2018,0.734
+Algeria,Africa,2018,0.629
+Angola,Africa,2018,0.633
+Argentina,South America,2018,0.733
+Armenia,West Asia,2018,0.678
+Australia,Oceania,2018,0.73
+Austria,Europe,2018,0.718
+Azerbaijan,West Asia,2018,0.68
+Bahamas,Central America,2018,0.741
+Bahrain,West Asia,2018,0.627
+Bangladesh,South Asia,2018,0.721
+Barbados,Central America,2018,0.753
+Belarus,Europe,2018,0.747
+Belgium,Europe,2018,0.738
+Belize,Central America,2018,0.662
+Benin,Africa,2018,0.654
+Bhutan,South Asia,2018,0.638
+Bolivia,South America,2018,0.748
+Bosnia and Herzegovina,Europe,2018,
+Botswana,Africa,2018,0.715
+Brazil,South America,2018,0.681
+Brunei Darussalam,Southeast Asia,2018,0.686
+Bulgaria,Europe,2018,0.756
+Burkina Faso,Africa,2018,0.629
+Burundi,Africa,2018,0.741
+Cambodia,Southeast Asia,2018,0.683
+Cameroon,Africa,2018,0.714
+Canada,North America,2018,0.771
+Cape Verde,Africa,2018,0.702
+Chad,Africa,2018,0.58
+Chile,South America,2018,0.717
+China,East Asia,2018,0.673
+Colombia,South America,2018,0.729
+Comoros,Africa,2018,
+Costa Rica,Central America,2018,0.749
+Côte d'Ivoire,Africa,2018,0.627
+Croatia,Europe,2018,0.712
+Cuba,Central America,2018,0.749
+Cyprus,West Asia,2018,0.684
+Czech Republic,Europe,2018,0.693
+Democratic Republic of the Congo,Africa,2018,
+Denmark,Europe,2018,0.778
+Dominican Republic,Central America,2018,0.701
+Ecuador,South America,2018,0.729
+Egypt,Africa,2018,0.614
+El Salvador,Central America,2018,0.69
+Estonia,Europe,2018,0.734
+Eswatini,Africa,2018,
+Ethiopia,Africa,2018,0.656
+Fiji,Oceania,2018,0.669
+Finland,Europe,2018,0.821
+France,Europe,2018,0.779
+"Gambia, The",Africa,2018,0.642
+Georgia,West Asia,2018,0.677
+Germany,Europe,2018,0.776
+Ghana,Africa,2018,0.688
+Greece,Europe,2018,0.696
+Guatemala,Central America,2018,0.668
+Guinea,Africa,2018,0.656
+Guyana,South America,2018,
+Honduras,Central America,2018,0.706
+Hungary,Europe,2018,0.674
+Iceland,Europe,2018,0.858
+India,South Asia,2018,0.665
+Indonesia,Southeast Asia,2018,0.691
+Iran,West Asia,2018,0.589
+Iraq,West Asia,2018,
+Ireland,Europe,2018,0.796
+Israel,West Asia,2018,0.722
+Italy,Europe,2018,0.706
+Jamaica,Central America,2018,0.724
+Japan,East Asia,2018,0.662
+Jordan,West Asia,2018,0.605
+Kazakhstan,Central Asia,2018,0.712
+Kenya,Africa,2018,0.7
+"Korea, Rep.",East Asia,2018,0.657
+Kuwait,West Asia,2018,0.63
+Kyrgyz Republic,Central Asia,2018,0.691
+Laos,Southeast Asia,2018,0.748
+Latvia,Europe,2018,0.758
+Lebanon,West Asia,2018,0.595
+Lesotho,Africa,2018,0.693
+Liberia,Africa,2018,0.681
+Lithuania,Europe,2018,0.749
+Luxembourg,Europe,2018,0.712
+North Macedonia,Europe,2018,0.707
+Madagascar,Africa,2018,0.691
+Malawi,Africa,2018,0.662
+Malaysia,Southeast Asia,2018,0.676
+Maldives,South Asia,2018,0.662
+Mali,Africa,2018,0.582
+Malta,Europe,2018,0.686
+Mauritania,Africa,2018,0.607
+Mauritius,Africa,2018,0.663
+Mexico,North America,2018,0.721
+Moldova,Europe,2018,0.733
+Mongolia,East Asia,2018,0.714
+Montenegro,Europe,2018,0.706
+Morocco,Africa,2018,0.607
+Mozambique,Africa,2018,0.721
+Myanmar,Southeast Asia,2018,0.69
+Namibia,Africa,2018,0.789
+Nepal,South Asia,2018,0.671
+Netherlands,Europe,2018,0.747
+New Zealand,Oceania,2018,0.801
+Nicaragua,Central America,2018,0.809
+Niger,Africa,2018,
+Nigeria,Africa,2018,0.621
+Norway,Europe,2018,0.835
+Oman,West Asia,2018,0.605
+Pakistan,South Asia,2018,0.55
+Panama,Central America,2018,0.722
+Papua New Guinea,Oceania,2018,
+Paraguay,South America,2018,0.672
+Peru,South America,2018,0.72
+Philippines,Southeast Asia,2018,0.799
+Poland,Europe,2018,0.728
+Portugal,Europe,2018,0.732
+Qatar,West Asia,2018,0.629
+Romania,Europe,2018,0.711
+Russia,Europe,2018,0.701
+Rwanda,Africa,2018,0.804
+Saudi Arabia,West Asia,2018,0.59
+Senegal,Africa,2018,0.682
+Serbia,Europe,2018,0.73
+Sierra Leone,Africa,2018,
+Singapore,Southeast Asia,2018,0.707
+Slovakia,Europe,2018,0.693
+Slovenia,Europe,2018,0.784
+South Africa,Africa,2018,0.755
+Spain,Europe,2018,0.746
+Sri Lanka,South Asia,2018,0.676
+Suriname,South America,2018,0.695
+Sweden,Europe,2018,0.822
+Switzerland,Europe,2018,0.755
+Syria,West Asia,2018,0.568
+Tajikistan,Central Asia,2018,0.638
+Tanzania,Africa,2018,0.704
+Thailand,Southeast Asia,2018,0.702
+Timor-Leste,Southeast Asia,2018,0.638
+Togo,Africa,2018,
+Trinidad and Tobago,Central America,2018,
+Tunisia,Africa,2018,0.648
+Turkey,West Asia,2018,0.628
+Uganda,Africa,2018,0.724
+Ukraine,Europe,2018,0.708
+United Arab Emirates,West Asia,2018,0.642
+United Kingdom,Europe,2018,0.744
+United States,North America,2018,0.72
+Uruguay,South America,2018,0.715
+Vanuatu,Oceania,2018,
+Venezuela,South America,2018,0.709
+Vietnam,Southeast Asia,2018,0.698
+Yemen,West Asia,2018,0.499
+Zambia,Africa,2018,
+Zimbabwe,Africa,2018,0.721
+Afghanistan,South Asia,2017,
+Albania,Europe,2017,0.728
+Algeria,Africa,2017,0.629
+Angola,Africa,2017,0.64
+Argentina,South America,2017,0.732
+Armenia,West Asia,2017,0.677
+Australia,Oceania,2017,0.731
+Austria,Europe,2017,0.709
+Azerbaijan,West Asia,2017,0.676
+Bahamas,Central America,2017,0.743
+Bahrain,West Asia,2017,0.632
+Bangladesh,South Asia,2017,0.719
+Barbados,Central America,2017,0.75
+Belarus,Europe,2017,0.744
+Belgium,Europe,2017,0.739
+Belize,Central America,2017,0.692
+Benin,Africa,2017,0.652
+Bhutan,South Asia,2017,0.638
+Bolivia,South America,2017,0.758
+Bosnia and Herzegovina,Europe,2017,
+Botswana,Africa,2017,0.72
+Brazil,South America,2017,0.684
+Brunei Darussalam,Southeast Asia,2017,0.671
+Bulgaria,Europe,2017,0.756
+Burkina Faso,Africa,2017,0.646
+Burundi,Africa,2017,0.755
+Cambodia,Southeast Asia,2017,0.676
+Cameroon,Africa,2017,0.689
+Canada,North America,2017,0.769
+Cape Verde,Africa,2017,0.686
+Chad,Africa,2017,0.575
+Chile,South America,2017,0.704
+China,East Asia,2017,0.674
+Colombia,South America,2017,0.731
+Comoros,Africa,2017,
+Costa Rica,Central America,2017,0.727
+Côte d'Ivoire,Africa,2017,0.611
+Croatia,Europe,2017,0.711
+Cuba,Central America,2017,0.745
+Cyprus,West Asia,2017,0.684
+Czech Republic,Europe,2017,0.688
+Democratic Republic of the Congo,Africa,2017,
+Denmark,Europe,2017,0.776
+Dominican Republic,Central America,2017,0.697
+Ecuador,South America,2017,0.724
+Egypt,Africa,2017,0.608
+El Salvador,Central America,2017,0.705
+Estonia,Europe,2017,0.731
+Eswatini,Africa,2017,0.67
+Ethiopia,Africa,2017,0.656
+Fiji,Oceania,2017,
+Finland,Europe,2017,0.823
+France,Europe,2017,0.778
+"Gambia, The",Africa,2017,0.649
+Georgia,West Asia,2017,0.679
+Germany,Europe,2017,0.778
+Ghana,Africa,2017,0.695
+Greece,Europe,2017,0.692
+Guatemala,Central America,2017,0.667
+Guinea,Africa,2017,0.659
+Guyana,South America,2017,
+Honduras,Central America,2017,0.711
+Hungary,Europe,2017,0.67
+Iceland,Europe,2017,0.878
+India,South Asia,2017,0.669
+Indonesia,Southeast Asia,2017,0.691
+Iran,West Asia,2017,0.583
+Iraq,West Asia,2017,
+Ireland,Europe,2017,0.794
+Israel,West Asia,2017,0.721
+Italy,Europe,2017,0.692
+Jamaica,Central America,2017,0.717
+Japan,East Asia,2017,0.657
+Jordan,West Asia,2017,0.604
+Kazakhstan,Central Asia,2017,0.713
+Kenya,Africa,2017,0.694
+"Korea, Rep.",East Asia,2017,0.65
+Kuwait,West Asia,2017,0.679
+Kyrgyz Republic,Central Asia,2017,0.691
+Laos,Southeast Asia,2017,0.703
+Latvia,Europe,2017,0.756
+Lebanon,West Asia,2017,0.596
+Lesotho,Africa,2017,0.695
+Liberia,Africa,2017,0.669
+Lithuania,Europe,2017,0.742
+Luxembourg,Europe,2017,0.706
+North Macedonia,Europe,2017,0.702
+Madagascar,Africa,2017,0.692
+Malawi,Africa,2017,0.672
+Malaysia,Southeast Asia,2017,0.67
+Maldives,South Asia,2017,0.669
+Mali,Africa,2017,0.583
+Malta,Europe,2017,0.682
+Mauritania,Africa,2017,0.614
+Mauritius,Africa,2017,0.664
+Mexico,North America,2017,0.692
+Moldova,Europe,2017,0.74
+Mongolia,East Asia,2017,0.713
+Montenegro,Europe,2017,0.693
+Morocco,Africa,2017,0.598
+Mozambique,Africa,2017,0.741
+Myanmar,Southeast Asia,2017,0.691
+Namibia,Africa,2017,0.777
+Nepal,South Asia,2017,0.664
+Netherlands,Europe,2017,0.737
+New Zealand,Oceania,2017,0.791
+Nicaragua,Central America,2017,0.814
+Niger,Africa,2017,
+Nigeria,Africa,2017,0.641
+Norway,Europe,2017,0.83
+Oman,West Asia,2017,
+Pakistan,South Asia,2017,0.546
+Panama,Central America,2017,0.722
+Papua New Guinea,Oceania,2017,
+Paraguay,South America,2017,0.678
+Peru,South America,2017,0.719
+Philippines,Southeast Asia,2017,0.79
+Poland,Europe,2017,0.728
+Portugal,Europe,2017,0.734
+Qatar,West Asia,2017,0.626
+Romania,Europe,2017,0.708
+Russia,Europe,2017,0.696
+Rwanda,Africa,2017,0.822
+Saudi Arabia,West Asia,2017,0.584
+Senegal,Africa,2017,0.684
+Serbia,Europe,2017,0.727
+Sierra Leone,Africa,2017,
+Singapore,Southeast Asia,2017,0.702
+Slovakia,Europe,2017,0.694
+Slovenia,Europe,2017,0.805
+South Africa,Africa,2017,0.756
+Spain,Europe,2017,0.746
+Sri Lanka,South Asia,2017,0.669
+Suriname,South America,2017,0.689
+Sweden,Europe,2017,0.816
+Switzerland,Europe,2017,0.755
+Syria,West Asia,2017,0.568
+Tajikistan,Central Asia,2017,0.678
+Tanzania,Africa,2017,0.7
+Thailand,Southeast Asia,2017,0.694
+Timor-Leste,Southeast Asia,2017,0.628
+Togo,Africa,2017,
+Trinidad and Tobago,Central America,2017,
+Tunisia,Africa,2017,0.651
+Turkey,West Asia,2017,0.625
+Uganda,Africa,2017,0.721
+Ukraine,Europe,2017,0.705
+United Arab Emirates,West Asia,2017,0.649
+United Kingdom,Europe,2017,0.77
+United States,North America,2017,0.718
+Uruguay,South America,2017,0.71
+Vanuatu,Oceania,2017,
+Venezuela,South America,2017,0.706
+Vietnam,Southeast Asia,2017,0.698
+Yemen,West Asia,2017,0.516
+Zambia,Africa,2017,
+Zimbabwe,Africa,2017,0.717
+Afghanistan,South Asia,2016,
+Albania,Europe,2016,0.704
+Algeria,Africa,2016,0.642
+Angola,Africa,2016,0.643
+Argentina,South America,2016,0.735
+Armenia,West Asia,2016,0.669
+Australia,Oceania,2016,0.721
+Austria,Europe,2016,0.716
+Azerbaijan,West Asia,2016,0.684
+Bahamas,Central America,2016,0.729
+Bahrain,West Asia,2016,0.615
+Bangladesh,South Asia,2016,0.698
+Barbados,Central America,2016,0.739
+Belarus,Europe,2016,0.737
+Belgium,Europe,2016,0.745
+Belize,Central America,2016,0.676
+Benin,Africa,2016,0.636
+Bhutan,South Asia,2016,0.642
+Bolivia,South America,2016,0.746
+Bosnia and Herzegovina,Europe,2016,
+Botswana,Africa,2016,0.715
+Brazil,South America,2016,0.687
+Brunei Darussalam,Southeast Asia,2016,0.669
+Bulgaria,Europe,2016,0.726
+Burkina Faso,Africa,2016,0.64
+Burundi,Africa,2016,0.768
+Cambodia,Southeast Asia,2016,0.658
+Cameroon,Africa,2016,0.684
+Canada,North America,2016,0.731
+Cape Verde,Africa,2016,0.729
+Chad,Africa,2016,0.587
+Chile,South America,2016,0.699
+China,East Asia,2016,0.676
+Colombia,South America,2016,0.727
+Comoros,Africa,2016,
+Costa Rica,Central America,2016,0.736
+Côte d'Ivoire,Africa,2016,0.597
+Croatia,Europe,2016,0.7
+Cuba,Central America,2016,0.74
+Cyprus,West Asia,2016,0.684
+Czech Republic,Europe,2016,0.69
+Democratic Republic of the Congo,Africa,2016,
+Denmark,Europe,2016,0.754
+Dominican Republic,Central America,2016,0.676
+Ecuador,South America,2016,0.726
+Egypt,Africa,2016,0.614
+El Salvador,Central America,2016,0.702
+Estonia,Europe,2016,0.747
+Eswatini,Africa,2016,0.665
+Ethiopia,Africa,2016,0.662
+Fiji,Oceania,2016,
+Finland,Europe,2016,0.845
+France,Europe,2016,0.755
+"Gambia, The",Africa,2016,0.667
+Georgia,West Asia,2016,0.681
+Germany,Europe,2016,0.766
+Ghana,Africa,2016,0.705
+Greece,Europe,2016,0.68
+Guatemala,Central America,2016,0.666
+Guinea,Africa,2016,0.64
+Guyana,South America,2016,
+Honduras,Central America,2016,0.69
+Hungary,Europe,2016,0.669
+Iceland,Europe,2016,0.874
+India,South Asia,2016,0.683
+Indonesia,Southeast Asia,2016,0.682
+Iran,West Asia,2016,0.587
+Iraq,West Asia,2016,
+Ireland,Europe,2016,0.797
+Israel,West Asia,2016,0.719
+Italy,Europe,2016,0.719
+Jamaica,Central America,2016,0.724
+Japan,East Asia,2016,0.66
+Jordan,West Asia,2016,0.603
+Kazakhstan,Central Asia,2016,0.718
+Kenya,Africa,2016,0.702
+"Korea, Rep.",East Asia,2016,0.649
+Kuwait,West Asia,2016,0.624
+Kyrgyz Republic,Central Asia,2016,0.687
+Laos,Southeast Asia,2016,
+Latvia,Europe,2016,0.755
+Lebanon,West Asia,2016,0.598
+Lesotho,Africa,2016,0.706
+Liberia,Africa,2016,0.652
+Lithuania,Europe,2016,0.744
+Luxembourg,Europe,2016,0.734
+North Macedonia,Europe,2016,0.696
+Madagascar,Africa,2016,0.704
+Malawi,Africa,2016,0.7
+Malaysia,Southeast Asia,2016,0.666
+Maldives,South Asia,2016,0.65
+Mali,Africa,2016,0.591
+Malta,Europe,2016,0.664
+Mauritania,Africa,2016,0.624
+Mauritius,Africa,2016,0.652
+Mexico,North America,2016,0.7
+Moldova,Europe,2016,0.741
+Mongolia,East Asia,2016,0.705
+Montenegro,Europe,2016,0.681
+Morocco,Africa,2016,0.597
+Mozambique,Africa,2016,0.75
+Myanmar,Southeast Asia,2016,
+Namibia,Africa,2016,0.765
+Nepal,South Asia,2016,0.661
+Netherlands,Europe,2016,0.756
+New Zealand,Oceania,2016,0.781
+Nicaragua,Central America,2016,0.78
+Niger,Africa,2016,
+Nigeria,Africa,2016,0.643
+Norway,Europe,2016,0.842
+Oman,West Asia,2016,0.612
+Pakistan,South Asia,2016,0.556
+Panama,Central America,2016,0.721
+Papua New Guinea,Oceania,2016,
+Paraguay,South America,2016,0.676
+Peru,South America,2016,0.687
+Philippines,Southeast Asia,2016,0.786
+Poland,Europe,2016,0.727
+Portugal,Europe,2016,0.737
+Qatar,West Asia,2016,0.643
+Romania,Europe,2016,0.69
+Russia,Europe,2016,0.691
+Rwanda,Africa,2016,0.8
+Saudi Arabia,West Asia,2016,0.583
+Senegal,Africa,2016,0.685
+Serbia,Europe,2016,0.72
+Sierra Leone,Africa,2016,
+Singapore,Southeast Asia,2016,0.712
+Slovakia,Europe,2016,0.679
+Slovenia,Europe,2016,0.786
+South Africa,Africa,2016,0.764
+Spain,Europe,2016,0.738
+Sri Lanka,South Asia,2016,0.673
+Suriname,South America,2016,0.679
+Sweden,Europe,2016,0.815
+Switzerland,Europe,2016,0.776
+Syria,West Asia,2016,0.567
+Tajikistan,Central Asia,2016,0.679
+Tanzania,Africa,2016,0.716
+Thailand,Southeast Asia,2016,0.699
+Timor-Leste,Southeast Asia,2016,0.637
+Togo,Africa,2016,
+Trinidad and Tobago,Central America,2016,0.723
+Tunisia,Africa,2016,0.636
+Turkey,West Asia,2016,0.623
+Uganda,Africa,2016,0.704
+Ukraine,Europe,2016,0.7
+United Arab Emirates,West Asia,2016,0.639
+United Kingdom,Europe,2016,0.752
+United States,North America,2016,0.722
+Uruguay,South America,2016,0.681
+Vanuatu,Oceania,2016,
+Venezuela,South America,2016,0.694
+Vietnam,Southeast Asia,2016,0.7
+Yemen,West Asia,2016,0.516
+Zambia,Africa,2016,
+Zimbabwe,Africa,2016,0.71
+Afghanistan,South Asia,2015,
+Albania,Europe,2015,0.701
+Algeria,Africa,2015,0.632
+Angola,Africa,2015,0.637
+Argentina,South America,2015,0.734
+Armenia,West Asia,2015,0.668
+Australia,Oceania,2015,0.733
+Austria,Europe,2015,0.733
+Azerbaijan,West Asia,2015,0.675
+Bahamas,Central America,2015,0.728
+Bahrain,West Asia,2015,0.644
+Bangladesh,South Asia,2015,0.704
+Barbados,Central America,2015,0.744
+Belarus,Europe,2015,0.734
+Belgium,Europe,2015,0.753
+Belize,Central America,2015,0.668
+Benin,Africa,2015,0.625
+Bhutan,South Asia,2015,0.646
+Bolivia,South America,2015,0.749
+Bosnia and Herzegovina,Europe,2015,
+Botswana,Africa,2015,0.71
+Brazil,South America,2015,0.686
+Brunei Darussalam,Southeast Asia,2015,0.684
+Bulgaria,Europe,2015,0.722
+Burkina Faso,Africa,2015,0.651
+Burundi,Africa,2015,0.748
+Cambodia,Southeast Asia,2015,0.662
+Cameroon,Africa,2015,0.682
+Canada,North America,2015,0.74
+Cape Verde,Africa,2015,0.717
+Chad,Africa,2015,0.58
+Chile,South America,2015,0.698
+China,East Asia,2015,0.682
+Colombia,South America,2015,0.725
+Comoros,Africa,2015,
+Costa Rica,Central America,2015,0.732
+Côte d'Ivoire,Africa,2015,0.606
+Croatia,Europe,2015,0.708
+Cuba,Central America,2015,0.74
+Cyprus,West Asia,2015,0.671
+Czech Republic,Europe,2015,0.687
+Democratic Republic of the Congo,Africa,2015,
+Denmark,Europe,2015,0.767
+Dominican Republic,Central America,2015,0.686
+Ecuador,South America,2015,0.738
+Egypt,Africa,2015,0.599
+El Salvador,Central America,2015,0.706
+Estonia,Europe,2015,0.749
+Eswatini,Africa,2015,0.67
+Ethiopia,Africa,2015,0.64
+Fiji,Oceania,2015,0.645
+Finland,Europe,2015,0.85
+France,Europe,2015,0.761
+"Gambia, The",Africa,2015,0.674
+Georgia,West Asia,2015,0.687
+Germany,Europe,2015,0.779
+Ghana,Africa,2015,0.704
+Greece,Europe,2015,0.685
+Guatemala,Central America,2015,0.667
+Guinea,Africa,2015,0.618
+Guyana,South America,2015,0.702
+Honduras,Central America,2015,0.688
+Hungary,Europe,2015,0.672
+Iceland,Europe,2015,0.881
+India,South Asia,2015,0.664
+Indonesia,Southeast Asia,2015,0.681
+Iran,West Asia,2015,0.58
+Iraq,West Asia,2015,
+Ireland,Europe,2015,0.807
+Israel,West Asia,2015,0.712
+Italy,Europe,2015,0.726
+Jamaica,Central America,2015,0.703
+Japan,East Asia,2015,0.67
+Jordan,West Asia,2015,0.593
+Kazakhstan,Central Asia,2015,0.719
+Kenya,Africa,2015,0.719
+"Korea, Rep.",East Asia,2015,0.651
+Kuwait,West Asia,2015,0.646
+Kyrgyz Republic,Central Asia,2015,0.693
+Laos,Southeast Asia,2015,0.713
+Latvia,Europe,2015,0.752
+Lebanon,West Asia,2015,0.598
+Lesotho,Africa,2015,0.706
+Liberia,Africa,2015,0.652
+Lithuania,Europe,2015,0.74
+Luxembourg,Europe,2015,0.738
+North Macedonia,Europe,2015,0.701
+Madagascar,Africa,2015,0.698
+Malawi,Africa,2015,0.701
+Malaysia,Southeast Asia,2015,0.655
+Maldives,South Asia,2015,0.652
+Mali,Africa,2015,0.599
+Malta,Europe,2015,0.668
+Mauritania,Africa,2015,0.613
+Mauritius,Africa,2015,0.646
+Mexico,North America,2015,0.699
+Moldova,Europe,2015,0.742
+Mongolia,East Asia,2015,0.709
+Montenegro,Europe,2015,0.689
+Morocco,Africa,2015,0.593
+Mozambique,Africa,2015,0.741
+Myanmar,Southeast Asia,2015,
+Namibia,Africa,2015,0.76
+Nepal,South Asia,2015,0.658
+Netherlands,Europe,2015,0.776
+New Zealand,Oceania,2015,0.782
+Nicaragua,Central America,2015,0.776
+Niger,Africa,2015,
+Nigeria,Africa,2015,0.638
+Norway,Europe,2015,0.85
+Oman,West Asia,2015,0.604
+Pakistan,South Asia,2015,0.559
+Panama,Central America,2015,0.772
+Papua New Guinea,Oceania,2015,
+Paraguay,South America,2015,0.666
+Peru,South America,2015,0.683
+Philippines,Southeast Asia,2015,0.79
+Poland,Europe,2015,0.715
+Portugal,Europe,2015,0.731
+Qatar,West Asia,2015,0.645
+Romania,Europe,2015,0.693
+Russia,Europe,2015,0.694
+Rwanda,Africa,2015,0.794
+Saudi Arabia,West Asia,2015,0.605
+Senegal,Africa,2015,0.698
+Serbia,Europe,2015,0.72
+Sierra Leone,Africa,2015,
+Singapore,Southeast Asia,2015,0.711
+Slovakia,Europe,2015,0.675
+Slovenia,Europe,2015,0.784
+South Africa,Africa,2015,0.759
+Spain,Europe,2015,0.742
+Sri Lanka,South Asia,2015,0.686
+Suriname,South America,2015,0.67
+Sweden,Europe,2015,0.823
+Switzerland,Europe,2015,0.785
+Syria,West Asia,2015,0.568
+Tajikistan,Central Asia,2015,0.675
+Tanzania,Africa,2015,0.718
+Thailand,Southeast Asia,2015,0.706
+Timor-Leste,Southeast Asia,2015,
+Togo,Africa,2015,
+Trinidad and Tobago,Central America,2015,0.72
+Tunisia,Africa,2015,0.634
+Turkey,West Asia,2015,0.624
+Uganda,Africa,2015,0.708
+Ukraine,Europe,2015,0.702
+United Arab Emirates,West Asia,2015,0.646
+United Kingdom,Europe,2015,0.758
+United States,North America,2015,0.74
+Uruguay,South America,2015,0.679
+Vanuatu,Oceania,2015,
+Venezuela,South America,2015,0.691
+Vietnam,Southeast Asia,2015,0.687
+Yemen,West Asia,2015,0.484
+Zambia,Africa,2015,0.65
+Zimbabwe,Africa,2015,0.709
+Afghanistan,South Asia,2014,
+Albania,Europe,2014,0.6869
+Algeria,Africa,2014,0.6182
+Angola,Africa,2014,0.6311
+Argentina,South America,2014,0.7317
+Armenia,West Asia,2014,0.6622
+Australia,Oceania,2014,0.7409
+Austria,Europe,2014,0.7266
+Azerbaijan,West Asia,2014,0.6753
+Bahamas,Central America,2014,0.7269
+Bahrain,West Asia,2014,0.6261
+Bangladesh,South Asia,2014,0.6973
+Barbados,Central America,2014,0.7289
+Belarus,Europe,2014,
+Belgium,Europe,2014,0.7809
+Belize,Central America,2014,0.6701
+Benin,Africa,2014,
+Bhutan,South Asia,2014,0.6364
+Bolivia,South America,2014,0.7049
+Bosnia and Herzegovina,Europe,2014,
+Botswana,Africa,2014,0.7129
+Brazil,South America,2014,0.6941
+Brunei Darussalam,Southeast Asia,2014,0.6719
+Bulgaria,Europe,2014,0.7444
+Burkina Faso,Africa,2014,0.65
+Burundi,Africa,2014,0.7565
+Cambodia,Southeast Asia,2014,0.652
+Cameroon,Africa,2014,
+Canada,North America,2014,0.7464
+Cape Verde,Africa,2014,0.7133
+Chad,Africa,2014,0.5764
+Chile,South America,2014,0.6975
+China,East Asia,2014,0.683
+Colombia,South America,2014,0.7122
+Comoros,Africa,2014,
+Costa Rica,Central America,2014,0.7165
+Côte d'Ivoire,Africa,2014,0.5874
+Croatia,Europe,2014,0.7075
+Cuba,Central America,2014,0.7317
+Cyprus,West Asia,2014,0.6741
+Czech Republic,Europe,2014,0.6737
+Democratic Republic of the Congo,Africa,2014,
+Denmark,Europe,2014,0.8025
+Dominican Republic,Central America,2014,0.6906
+Ecuador,South America,2014,0.7455
+Egypt,Africa,2014,0.6064
+El Salvador,Central America,2014,0.6863
+Estonia,Europe,2014,0.7017
+Eswatini,Africa,2014,
+Ethiopia,Africa,2014,0.6144
+Fiji,Oceania,2014,0.6286
+Finland,Europe,2014,0.8453
+France,Europe,2014,0.7588
+"Gambia, The",Africa,2014,
+Georgia,West Asia,2014,0.6855
+Germany,Europe,2014,0.778
+Ghana,Africa,2014,0.6661
+Greece,Europe,2014,0.6784
+Guatemala,Central America,2014,0.6821
+Guinea,Africa,2014,
+Guyana,South America,2014,0.701
+Honduras,Central America,2014,0.6935
+Hungary,Europe,2014,0.6759
+Iceland,Europe,2014,0.8594
+India,South Asia,2014,0.6455
+Indonesia,Southeast Asia,2014,0.6725
+Iran,West Asia,2014,0.5811
+Iraq,West Asia,2014,
+Ireland,Europe,2014,0.785
+Israel,West Asia,2014,0.7005
+Italy,Europe,2014,0.6973
+Jamaica,Central America,2014,0.7128
+Japan,East Asia,2014,0.6584
+Jordan,West Asia,2014,0.5968
+Kazakhstan,Central Asia,2014,0.721
+Kenya,Africa,2014,0.7258
+"Korea, Rep.",East Asia,2014,0.6403
+Kuwait,West Asia,2014,0.6457
+Kyrgyz Republic,Central Asia,2014,0.6974
+Laos,Southeast Asia,2014,0.7044
+Latvia,Europe,2014,0.7691
+Lebanon,West Asia,2014,0.5923
+Lesotho,Africa,2014,0.7255
+Liberia,Africa,2014,
+Lithuania,Europe,2014,0.7208
+Luxembourg,Europe,2014,0.7333
+North Macedonia,Europe,2014,0.6943
+Madagascar,Africa,2014,0.7214
+Malawi,Africa,2014,0.7281
+Malaysia,Southeast Asia,2014,0.652
+Maldives,South Asia,2014,0.6557
+Mali,Africa,2014,0.5779
+Malta,Europe,2014,0.6707
+Mauritania,Africa,2014,0.6029
+Mauritius,Africa,2014,0.6541
+Mexico,North America,2014,0.69
+Moldova,Europe,2014,0.7405
+Mongolia,East Asia,2014,0.7212
+Montenegro,Europe,2014,
+Morocco,Africa,2014,0.5988
+Mozambique,Africa,2014,0.737
+Myanmar,Southeast Asia,2014,
+Namibia,Africa,2014,0.7219
+Nepal,South Asia,2014,0.6458
+Netherlands,Europe,2014,0.773
+New Zealand,Oceania,2014,0.7772
+Nicaragua,Central America,2014,0.7894
+Niger,Africa,2014,
+Nigeria,Africa,2014,0.6391
+Norway,Europe,2014,0.8374
+Oman,West Asia,2014,0.6091
+Pakistan,South Asia,2014,0.5522
+Panama,Central America,2014,0.7195
+Papua New Guinea,Oceania,2014,
+Paraguay,South America,2014,0.689
+Peru,South America,2014,0.7198
+Philippines,Southeast Asia,2014,0.7814
+Poland,Europe,2014,0.7051
+Portugal,Europe,2014,0.7243
+Qatar,West Asia,2014,0.6403
+Romania,Europe,2014,0.6936
+Russia,Europe,2014,0.6927
+Rwanda,Africa,2014,
+Saudi Arabia,West Asia,2014,0.6059
+Senegal,Africa,2014,0.6912
+Serbia,Europe,2014,0.7086
+Sierra Leone,Africa,2014,
+Singapore,Southeast Asia,2014,0.7046
+Slovakia,Europe,2014,0.6806
+Slovenia,Europe,2014,0.7443
+South Africa,Africa,2014,0.7527
+Spain,Europe,2014,0.7325
+Sri Lanka,South Asia,2014,0.6903
+Suriname,South America,2014,0.6504
+Sweden,Europe,2014,0.8165
+Switzerland,Europe,2014,0.7798
+Syria,West Asia,2014,0.5775
+Tajikistan,Central Asia,2014,0.6654
+Tanzania,Africa,2014,0.7182
+Thailand,Southeast Asia,2014,0.7027
+Timor-Leste,Southeast Asia,2014,
+Togo,Africa,2014,
+Trinidad and Tobago,Central America,2014,0.7154
+Tunisia,Africa,2014,0.6272
+Turkey,West Asia,2014,0.6183
+Uganda,Africa,2014,0.6821
+Ukraine,Europe,2014,0.7056
+United Arab Emirates,West Asia,2014,0.6436
+United Kingdom,Europe,2014,0.7383
+United States,North America,2014,0.7463
+Uruguay,South America,2014,0.6871
+Vanuatu,Oceania,2014,
+Venezuela,South America,2014,0.6851
+Vietnam,Southeast Asia,2014,0.6915
+Yemen,West Asia,2014,0.5145
+Zambia,Africa,2014,0.6364
+Zimbabwe,Africa,2014,0.7013
+Afghanistan,South Asia,2013,
+Albania,Europe,2013,0.6412
+Algeria,Africa,2013,0.5966
+Angola,Africa,2013,0.6659
+Argentina,South America,2013,0.7195
+Armenia,West Asia,2013,0.6634
+Australia,Oceania,2013,0.739
+Austria,Europe,2013,0.7437
+Azerbaijan,West Asia,2013,0.6582
+Bahamas,Central America,2013,0.7128
+Bahrain,West Asia,2013,0.6334
+Bangladesh,South Asia,2013,0.6848
+Barbados,Central America,2013,0.7301
+Belarus,Europe,2013,
+Belgium,Europe,2013,0.7684
+Belize,Central America,2013,0.6449
+Benin,Africa,2013,0.5885
+Bhutan,South Asia,2013,0.6651
+Bolivia,South America,2013,0.734
+Bosnia and Herzegovina,Europe,2013,
+Botswana,Africa,2013,0.6752
+Brazil,South America,2013,0.6949
+Brunei Darussalam,Southeast Asia,2013,0.673
+Bulgaria,Europe,2013,0.7097
+Burkina Faso,Africa,2013,0.6513
+Burundi,Africa,2013,0.7397
+Cambodia,Southeast Asia,2013,0.6509
+Cameroon,Africa,2013,0.656
+Canada,North America,2013,0.7425
+Cape Verde,Africa,2013,0.7122
+Chad,Africa,2013,0.5588
+Chile,South America,2013,0.667
+China,East Asia,2013,0.6908
+Colombia,South America,2013,0.7171
+Comoros,Africa,2013,
+Costa Rica,Central America,2013,0.7241
+Côte d'Ivoire,Africa,2013,0.5814
+Croatia,Europe,2013,0.7069
+Cuba,Central America,2013,0.754
+Cyprus,West Asia,2013,0.6801
+Czech Republic,Europe,2013,0.677
+Democratic Republic of the Congo,Africa,2013,
+Denmark,Europe,2013,0.7779
+Dominican Republic,Central America,2013,0.6867
+Ecuador,South America,2013,0.7389
+Egypt,Africa,2013,0.5935
+El Salvador,Central America,2013,0.6609
+Estonia,Europe,2013,0.6997
+Eswatini,Africa,2013,
+Ethiopia,Africa,2013,0.6198
+Fiji,Oceania,2013,0.6286
+Finland,Europe,2013,0.8421
+France,Europe,2013,0.7089
+"Gambia, The",Africa,2013,
+Georgia,West Asia,2013,0.675
+Germany,Europe,2013,0.7583
+Ghana,Africa,2013,0.6811
+Greece,Europe,2013,0.6782
+Guatemala,Central America,2013,0.6304
+Guinea,Africa,2013,
+Guyana,South America,2013,0.7085
+Honduras,Central America,2013,0.6773
+Hungary,Europe,2013,0.6742
+Iceland,Europe,2013,0.8731
+India,South Asia,2013,0.6551
+Indonesia,Southeast Asia,2013,0.6613
+Iran,West Asia,2013,0.5842
+Iraq,West Asia,2013,
+Ireland,Europe,2013,0.7823
+Israel,West Asia,2013,0.7032
+Italy,Europe,2013,0.6885
+Jamaica,Central America,2013,0.7085
+Japan,East Asia,2013,0.6498
+Jordan,West Asia,2013,0.6093
+Kazakhstan,Central Asia,2013,0.7218
+Kenya,Africa,2013,0.6803
+"Korea, Rep.",East Asia,2013,0.6351
+Kuwait,West Asia,2013,0.6292
+Kyrgyz Republic,Central Asia,2013,0.6948
+Laos,Southeast Asia,2013,0.6993
+Latvia,Europe,2013,0.761
+Lebanon,West Asia,2013,0.6028
+Lesotho,Africa,2013,0.753
+Liberia,Africa,2013,
+Lithuania,Europe,2013,0.7308
+Luxembourg,Europe,2013,0.741
+North Macedonia,Europe,2013,0.7013
+Madagascar,Africa,2013,0.7016
+Malawi,Africa,2013,0.7139
+Malaysia,Southeast Asia,2013,0.6518
+Maldives,South Asia,2013,0.6604
+Mali,Africa,2013,0.5872
+Malta,Europe,2013,0.6761
+Mauritania,Africa,2013,0.581
+Mauritius,Africa,2013,0.6599
+Mexico,North America,2013,0.6917
+Moldova,Europe,2013,0.7037
+Mongolia,East Asia,2013,0.7204
+Montenegro,Europe,2013,
+Morocco,Africa,2013,0.5845
+Mozambique,Africa,2013,0.7349
+Myanmar,Southeast Asia,2013,
+Namibia,Africa,2013,0.7094
+Nepal,South Asia,2013,0.6053
+Netherlands,Europe,2013,0.7608
+New Zealand,Oceania,2013,0.7799
+Nicaragua,Central America,2013,0.7715
+Niger,Africa,2013,
+Nigeria,Africa,2013,0.6469
+Norway,Europe,2013,0.8417
+Oman,West Asia,2013,0.6053
+Pakistan,South Asia,2013,0.5459
+Panama,Central America,2013,0.7164
+Papua New Guinea,Oceania,2013,
+Paraguay,South America,2013,0.6724
+Peru,South America,2013,0.6787
+Philippines,Southeast Asia,2013,0.7832
+Poland,Europe,2013,0.7031
+Portugal,Europe,2013,0.7056
+Qatar,West Asia,2013,0.6299
+Romania,Europe,2013,0.6908
+Russia,Europe,2013,0.6983
+Rwanda,Africa,2013,
+Saudi Arabia,West Asia,2013,0.5879
+Senegal,Africa,2013,0.6923
+Serbia,Europe,2013,0.7116
+Sierra Leone,Africa,2013,
+Singapore,Southeast Asia,2013,0.7
+Slovakia,Europe,2013,0.6857
+Slovenia,Europe,2013,0.7155
+South Africa,Africa,2013,0.751
+Spain,Europe,2013,0.7266
+Sri Lanka,South Asia,2013,0.7019
+Suriname,South America,2013,0.6369
+Sweden,Europe,2013,0.8129
+Switzerland,Europe,2013,0.7736
+Syria,West Asia,2013,0.5661
+Tajikistan,Central Asia,2013,0.6682
+Tanzania,Africa,2013,0.6928
+Thailand,Southeast Asia,2013,0.6928
+Timor-Leste,Southeast Asia,2013,
+Togo,Africa,2013,
+Trinidad and Tobago,Central America,2013,0.7166
+Tunisia,Africa,2013,
+Turkey,West Asia,2013,0.6081
+Uganda,Africa,2013,0.7086
+Ukraine,Europe,2013,0.6935
+United Arab Emirates,West Asia,2013,0.6372
+United Kingdom,Europe,2013,0.744
+United States,North America,2013,0.7392
+Uruguay,South America,2013,0.6803
+Vanuatu,Oceania,2013,
+Venezuela,South America,2013,0.706
+Vietnam,Southeast Asia,2013,0.6863
+Yemen,West Asia,2013,0.5128
+Zambia,Africa,2013,0.6312
+Zimbabwe,Africa,2013,
+Afghanistan,South Asia,2012,
+Albania,Europe,2012,0.6655
+Algeria,Africa,2012,0.6112
+Angola,Africa,2012,
+Argentina,South America,2012,0.7212
+Armenia,West Asia,2012,0.6636
+Australia,Oceania,2012,0.7294
+Austria,Europe,2012,0.7391
+Azerbaijan,West Asia,2012,0.6546
+Bahamas,Central America,2012,0.7156
+Bahrain,West Asia,2012,0.6298
+Bangladesh,South Asia,2012,0.6684
+Barbados,Central America,2012,0.7232
+Belarus,Europe,2012,
+Belgium,Europe,2012,0.7652
+Belize,Central America,2012,0.6465
+Benin,Africa,2012,0.6258
+Bhutan,South Asia,2012,
+Bolivia,South America,2012,0.7222
+Bosnia and Herzegovina,Europe,2012,
+Botswana,Africa,2012,0.6744
+Brazil,South America,2012,0.6909
+Brunei Darussalam,Southeast Asia,2012,0.675
+Bulgaria,Europe,2012,0.7021
+Burkina Faso,Africa,2012,0.6455
+Burundi,Africa,2012,0.7338
+Cambodia,Southeast Asia,2012,0.6457
+Cameroon,Africa,2012,0.6291
+Canada,North America,2012,0.7381
+Cape Verde,Africa,2012,0.718
+Chad,Africa,2012,0.5594
+Chile,South America,2012,0.6676
+China,East Asia,2012,0.6853
+Colombia,South America,2012,0.6901
+Comoros,Africa,2012,
+Costa Rica,Central America,2012,0.7225
+Côte d'Ivoire,Africa,2012,0.5785
+Croatia,Europe,2012,0.7053
+Cuba,Central America,2012,0.7417
+Cyprus,West Asia,2012,0.6732
+Czech Republic,Europe,2012,0.6767
+Democratic Republic of the Congo,Africa,2012,
+Denmark,Europe,2012,0.7777
+Dominican Republic,Central America,2012,0.6659
+Ecuador,South America,2012,0.7206
+Egypt,Africa,2012,0.5975
+El Salvador,Central America,2012,0.663
+Estonia,Europe,2012,0.6977
+Eswatini,Africa,2012,
+Ethiopia,Africa,2012,0.62
+Fiji,Oceania,2012,0.6285
+Finland,Europe,2012,0.8451
+France,Europe,2012,0.6984
+"Gambia, The",Africa,2012,0.663
+Georgia,West Asia,2012,0.6691
+Germany,Europe,2012,0.7629
+Ghana,Africa,2012,0.6778
+Greece,Europe,2012,0.6716
+Guatemala,Central America,2012,0.626
+Guinea,Africa,2012,
+Guyana,South America,2012,0.7119
+Honduras,Central America,2012,0.6763
+Hungary,Europe,2012,0.6718
+Iceland,Europe,2012,0.864
+India,South Asia,2012,0.6442
+Indonesia,Southeast Asia,2012,0.6591
+Iran,West Asia,2012,0.5927
+Iraq,West Asia,2012,
+Ireland,Europe,2012,0.7839
+Israel,West Asia,2012,0.6989
+Italy,Europe,2012,0.6729
+Jamaica,Central America,2012,0.7035
+Japan,East Asia,2012,0.653
+Jordan,West Asia,2012,0.6103
+Kazakhstan,Central Asia,2012,0.7213
+Kenya,Africa,2012,0.6768
+"Korea, Rep.",East Asia,2012,0.6356
+Kuwait,West Asia,2012,0.632
+Kyrgyz Republic,Central Asia,2012,0.7013
+Laos,Southeast Asia,2012,
+Latvia,Europe,2012,0.7572
+Lebanon,West Asia,2012,0.603
+Lesotho,Africa,2012,0.7608
+Liberia,Africa,2012,
+Lithuania,Europe,2012,0.7191
+Luxembourg,Europe,2012,0.7439
+North Macedonia,Europe,2012,0.6968
+Madagascar,Africa,2012,0.6982
+Malawi,Africa,2012,0.7166
+Malaysia,Southeast Asia,2012,0.6539
+Maldives,South Asia,2012,0.6616
+Mali,Africa,2012,0.5842
+Malta,Europe,2012,0.6666
+Mauritania,Africa,2012,0.6129
+Mauritius,Africa,2012,0.6547
+Mexico,North America,2012,0.6712
+Moldova,Europe,2012,0.7101
+Mongolia,East Asia,2012,0.7111
+Montenegro,Europe,2012,
+Morocco,Africa,2012,0.5833
+Mozambique,Africa,2012,0.735
+Myanmar,Southeast Asia,2012,
+Namibia,Africa,2012,0.7121
+Nepal,South Asia,2012,0.6026
+Netherlands,Europe,2012,0.7659
+New Zealand,Oceania,2012,0.7805
+Nicaragua,Central America,2012,0.7697
+Niger,Africa,2012,
+Nigeria,Africa,2012,0.6315
+Norway,Europe,2012,0.8403
+Oman,West Asia,2012,0.5986
+Pakistan,South Asia,2012,0.5478
+Panama,Central America,2012,0.7122
+Papua New Guinea,Oceania,2012,
+Paraguay,South America,2012,0.6714
+Peru,South America,2012,0.6742
+Philippines,Southeast Asia,2012,0.7757
+Poland,Europe,2012,0.7015
+Portugal,Europe,2012,0.7071
+Qatar,West Asia,2012,0.6264
+Romania,Europe,2012,0.6859
+Russia,Europe,2012,0.698
+Rwanda,Africa,2012,
+Saudi Arabia,West Asia,2012,0.5731
+Senegal,Africa,2012,0.6657
+Serbia,Europe,2012,0.7037
+Sierra Leone,Africa,2012,
+Singapore,Southeast Asia,2012,0.6989
+Slovakia,Europe,2012,0.6824
+Slovenia,Europe,2012,0.7132
+South Africa,Africa,2012,0.7496
+Spain,Europe,2012,0.7266
+Sri Lanka,South Asia,2012,0.7122
+Suriname,South America,2012,0.6409
+Sweden,Europe,2012,0.8159
+Switzerland,Europe,2012,0.7672
+Syria,West Asia,2012,0.5626
+Tajikistan,Central Asia,2012,0.6608
+Tanzania,Africa,2012,0.7091
+Thailand,Southeast Asia,2012,0.6893
+Timor-Leste,Southeast Asia,2012,0.6855
+Togo,Africa,2012,
+Trinidad and Tobago,Central America,2012,0.7116
+Tunisia,Africa,2012,
+Turkey,West Asia,2012,0.6015
+Uganda,Africa,2012,0.7228
+Ukraine,Europe,2012,0.6894
+United Arab Emirates,West Asia,2012,0.6392
+United Kingdom,Europe,2012,0.7433
+United States,North America,2012,0.7373
+Uruguay,South America,2012,0.6745
+Vanuatu,Oceania,2012,
+Venezuela,South America,2012,0.706
+Vietnam,Southeast Asia,2012,0.6867
+Yemen,West Asia,2012,0.5054
+Zambia,Africa,2012,0.6279
+Zimbabwe,Africa,2012,
+Afghanistan,South Asia,2011,
+Albania,Europe,2011,0.6748
+Algeria,Africa,2011,0.5991
+Angola,Africa,2011,0.6624
+Argentina,South America,2011,0.7236
+Armenia,West Asia,2011,0.6654
+Australia,Oceania,2011,0.7291
+Austria,Europe,2011,0.7165
+Azerbaijan,West Asia,2011,0.6577
+Bahamas,Central America,2011,0.734
+Bahrain,West Asia,2011,0.6232
+Bangladesh,South Asia,2011,0.6812
+Barbados,Central America,2011,0.717
+Belarus,Europe,2011,
+Belgium,Europe,2011,0.7531
+Belize,Central America,2011,0.6489
+Benin,Africa,2011,0.5832
+Bhutan,South Asia,2011,
+Bolivia,South America,2011,0.6862
+Bosnia and Herzegovina,Europe,2011,
+Botswana,Africa,2011,0.6832
+Brazil,South America,2011,0.6679
+Brunei Darussalam,Southeast Asia,2011,0.6787
+Bulgaria,Europe,2011,0.6987
+Burkina Faso,Africa,2011,0.6153
+Burundi,Africa,2011,0.727
+Cambodia,Southeast Asia,2011,0.6464
+Cameroon,Africa,2011,0.6073
+Canada,North America,2011,0.7407
+Cape Verde,Africa,2011,
+Chad,Africa,2011,0.5334
+Chile,South America,2011,0.703
+China,East Asia,2011,0.6866
+Colombia,South America,2011,0.6714
+Comoros,Africa,2011,
+Costa Rica,Central America,2011,0.7266
+Côte d'Ivoire,Africa,2011,0.5773
+Croatia,Europe,2011,0.7006
+Cuba,Central America,2011,0.7394
+Cyprus,West Asia,2011,0.6567
+Czech Republic,Europe,2011,0.6789
+Democratic Republic of the Congo,Africa,2011,
+Denmark,Europe,2011,0.7778
+Dominican Republic,Central America,2011,0.6682
+Ecuador,South America,2011,0.7035
+Egypt,Africa,2011,0.5933
+El Salvador,Central America,2011,0.6567
+Estonia,Europe,2011,0.6983
+Eswatini,Africa,2011,
+Ethiopia,Africa,2011,0.6136
+Fiji,Oceania,2011,0.6255
+Finland,Europe,2011,0.8383
+France,Europe,2011,0.7018
+"Gambia, The",Africa,2011,0.6763
+Georgia,West Asia,2011,0.6624
+Germany,Europe,2011,0.759
+Ghana,Africa,2011,0.6811
+Greece,Europe,2011,0.6916
+Guatemala,Central America,2011,0.6229
+Guinea,Africa,2011,
+Guyana,South America,2011,0.7084
+Honduras,Central America,2011,0.6945
+Hungary,Europe,2011,0.6642
+Iceland,Europe,2011,0.853
+India,South Asia,2011,0.619
+Indonesia,Southeast Asia,2011,0.6594
+Iran,West Asia,2011,0.5894
+Iraq,West Asia,2011,
+Ireland,Europe,2011,0.783
+Israel,West Asia,2011,0.6926
+Italy,Europe,2011,0.6796
+Jamaica,Central America,2011,0.7028
+Japan,East Asia,2011,0.6514
+Jordan,West Asia,2011,0.6117
+Kazakhstan,Central Asia,2011,0.701
+Kenya,Africa,2011,0.6493
+"Korea, Rep.",East Asia,2011,0.6281
+Kuwait,West Asia,2011,0.6322
+Kyrgyz Republic,Central Asia,2011,0.7036
+Laos,Southeast Asia,2011,
+Latvia,Europe,2011,0.7399
+Lebanon,West Asia,2011,0.6083
+Lesotho,Africa,2011,0.7666
+Liberia,Africa,2011,
+Lithuania,Europe,2011,0.7131
+Luxembourg,Europe,2011,0.7216
+North Macedonia,Europe,2011,0.6966
+Madagascar,Africa,2011,0.6797
+Malawi,Africa,2011,0.685
+Malaysia,Southeast Asia,2011,0.6525
+Maldives,South Asia,2011,0.648
+Mali,Africa,2011,0.5752
+Malta,Europe,2011,0.6658
+Mauritania,Africa,2011,0.6164
+Mauritius,Africa,2011,0.6529
+Mexico,North America,2011,0.6604
+Moldova,Europe,2011,0.7083
+Mongolia,East Asia,2011,0.714
+Montenegro,Europe,2011,
+Morocco,Africa,2011,0.5804
+Mozambique,Africa,2011,0.7251
+Myanmar,Southeast Asia,2011,
+Namibia,Africa,2011,0.7177
+Nepal,South Asia,2011,0.5888
+Netherlands,Europe,2011,0.747
+New Zealand,Oceania,2011,0.781
+Nicaragua,Central America,2011,0.7245
+Niger,Africa,2011,
+Nigeria,Africa,2011,0.6011
+Norway,Europe,2011,0.8404
+Oman,West Asia,2011,0.5873
+Pakistan,South Asia,2011,0.5583
+Panama,Central America,2011,0.7042
+Papua New Guinea,Oceania,2011,
+Paraguay,South America,2011,0.6818
+Peru,South America,2011,0.6796
+Philippines,Southeast Asia,2011,0.7685
+Poland,Europe,2011,0.7038
+Portugal,Europe,2011,0.7144
+Qatar,West Asia,2011,0.623
+Romania,Europe,2011,0.6812
+Russia,Europe,2011,0.7037
+Rwanda,Africa,2011,
+Saudi Arabia,West Asia,2011,0.5753
+Senegal,Africa,2011,0.6573
+Serbia,Europe,2011,
+Sierra Leone,Africa,2011,
+Singapore,Southeast Asia,2011,0.6914
+Slovakia,Europe,2011,0.6797
+Slovenia,Europe,2011,0.7041
+South Africa,Africa,2011,0.7478
+Spain,Europe,2011,0.758
+Sri Lanka,South Asia,2011,0.7212
+Suriname,South America,2011,0.6395
+Sweden,Europe,2011,0.8044
+Switzerland,Europe,2011,0.7627
+Syria,West Asia,2011,0.5896
+Tajikistan,Central Asia,2011,0.6526
+Tanzania,Africa,2011,0.6904
+Thailand,Southeast Asia,2011,0.6892
+Timor-Leste,Southeast Asia,2011,
+Togo,Africa,2011,
+Trinidad and Tobago,Central America,2011,0.7372
+Tunisia,Africa,2011,0.6255
+Turkey,West Asia,2011,0.5954
+Uganda,Africa,2011,0.722
+Ukraine,Europe,2011,0.6861
+United Arab Emirates,West Asia,2011,0.6454
+United Kingdom,Europe,2011,0.7462
+United States,North America,2011,0.7412
+Uruguay,South America,2011,0.6907
+Vanuatu,Oceania,2011,
+Venezuela,South America,2011,0.6861
+Vietnam,Southeast Asia,2011,0.6732
+Yemen,West Asia,2011,0.4873
+Zambia,Africa,2011,0.63
+Zimbabwe,Africa,2011,0.6607
+Afghanistan,South Asia,2010,
+Albania,Europe,2010,0.6726
+Algeria,Africa,2010,0.6052
+Angola,Africa,2010,0.6712
+Argentina,South America,2010,0.7187
+Armenia,West Asia,2010,0.6669
+Australia,Oceania,2010,0.7271
+Austria,Europe,2010,0.7091
+Azerbaijan,West Asia,2010,0.6446
+Bahamas,Central America,2010,0.7128
+Bahrain,West Asia,2010,0.6217
+Bangladesh,South Asia,2010,0.6702
+Barbados,Central America,2010,0.7176
+Belarus,Europe,2010,
+Belgium,Europe,2010,0.7509
+Belize,Central America,2010,0.6536
+Benin,Africa,2010,0.5719
+Bhutan,South Asia,2010,
+Bolivia,South America,2010,0.6751
+Bosnia and Herzegovina,Europe,2010,
+Botswana,Africa,2010,0.6876
+Brazil,South America,2010,0.6655
+Brunei Darussalam,Southeast Asia,2010,0.6748
+Bulgaria,Europe,2010,0.6983
+Burkina Faso,Africa,2010,0.6162
+Burundi,Africa,2010,
+Cambodia,Southeast Asia,2010,0.6482
+Cameroon,Africa,2010,0.611
+Canada,North America,2010,0.7372
+Cape Verde,Africa,2010,
+Chad,Africa,2010,0.533
+Chile,South America,2010,0.7013
+China,East Asia,2010,0.6881
+Colombia,South America,2010,0.6927
+Comoros,Africa,2010,
+Costa Rica,Central America,2010,0.7194
+Côte d'Ivoire,Africa,2010,0.5691
+Croatia,Europe,2010,0.6939
+Cuba,Central America,2010,0.7253
+Cyprus,West Asia,2010,0.6642
+Czech Republic,Europe,2010,0.685
+Democratic Republic of the Congo,Africa,2010,
+Denmark,Europe,2010,0.7719
+Dominican Republic,Central America,2010,0.6774
+Ecuador,South America,2010,0.7072
+Egypt,Africa,2010,0.5899
+El Salvador,Central America,2010,0.6596
+Estonia,Europe,2010,0.7018
+Eswatini,Africa,2010,
+Ethiopia,Africa,2010,0.6019
+Fiji,Oceania,2010,0.6256
+Finland,Europe,2010,0.826
+France,Europe,2010,0.7025
+"Gambia, The",Africa,2010,0.6762
+Georgia,West Asia,2010,0.6598
+Germany,Europe,2010,0.753
+Ghana,Africa,2010,0.6782
+Greece,Europe,2010,0.6908
+Guatemala,Central America,2010,0.6238
+Guinea,Africa,2010,
+Guyana,South America,2010,0.709
+Honduras,Central America,2010,0.6927
+Hungary,Europe,2010,0.672
+Iceland,Europe,2010,0.8496
+India,South Asia,2010,0.6155
+Indonesia,Southeast Asia,2010,0.6615
+Iran,West Asia,2010,0.5933
+Iraq,West Asia,2010,
+Ireland,Europe,2010,0.7773
+Israel,West Asia,2010,0.6957
+Italy,Europe,2010,0.6765
+Jamaica,Central America,2010,0.7037
+Japan,East Asia,2010,0.6524
+Jordan,West Asia,2010,0.6048
+Kazakhstan,Central Asia,2010,0.7055
+Kenya,Africa,2010,0.6499
+"Korea, Rep.",East Asia,2010,0.6342
+Kuwait,West Asia,2010,0.6318
+Kyrgyz Republic,Central Asia,2010,0.6973
+Laos,Southeast Asia,2010,
+Latvia,Europe,2010,0.7429
+Lebanon,West Asia,2010,0.6084
+Lesotho,Africa,2010,0.7678
+Liberia,Africa,2010,
+Lithuania,Europe,2010,0.7132
+Luxembourg,Europe,2010,0.7231
+North Macedonia,Europe,2010,0.6996
+Madagascar,Africa,2010,0.6713
+Malawi,Africa,2010,0.6824
+Malaysia,Southeast Asia,2010,0.6479
+Maldives,South Asia,2010,0.6452
+Mali,Africa,2010,0.568
+Malta,Europe,2010,0.6695
+Mauritania,Africa,2010,0.6152
+Mauritius,Africa,2010,0.652
+Mexico,North America,2010,0.6577
+Moldova,Europe,2010,0.716
+Mongolia,East Asia,2010,0.7194
+Montenegro,Europe,2010,
+Morocco,Africa,2010,0.5767
+Mozambique,Africa,2010,0.7329
+Myanmar,Southeast Asia,2010,
+Namibia,Africa,2010,0.7238
+Nepal,South Asia,2010,0.6084
+Netherlands,Europe,2010,0.7444
+New Zealand,Oceania,2010,0.7808
+Nicaragua,Central America,2010,0.7176
+Niger,Africa,2010,
+Nigeria,Africa,2010,0.6055
+Norway,Europe,2010,0.8404
+Oman,West Asia,2010,0.595
+Pakistan,South Asia,2010,0.5465
+Panama,Central America,2010,0.7072
+Papua New Guinea,Oceania,2010,
+Paraguay,South America,2010,0.6804
+Peru,South America,2010,0.6895
+Philippines,Southeast Asia,2010,0.7654
+Poland,Europe,2010,0.7037
+Portugal,Europe,2010,0.7171
+Qatar,West Asia,2010,0.6059
+Romania,Europe,2010,0.6826
+Russia,Europe,2010,0.7036
+Rwanda,Africa,2010,
+Saudi Arabia,West Asia,2010,0.5713
+Senegal,Africa,2010,0.6414
+Serbia,Europe,2010,
+Sierra Leone,Africa,2010,
+Singapore,Southeast Asia,2010,0.6914
+Slovakia,Europe,2010,0.6778
+Slovenia,Europe,2010,0.7047
+South Africa,Africa,2010,0.7535
+Spain,Europe,2010,0.7554
+Sri Lanka,South Asia,2010,0.7458
+Suriname,South America,2010,0.6407
+Sweden,Europe,2010,0.8024
+Switzerland,Europe,2010,0.7562
+Syria,West Asia,2010,0.5926
+Tajikistan,Central Asia,2010,0.6598
+Tanzania,Africa,2010,0.6829
+Thailand,Southeast Asia,2010,0.691
+Timor-Leste,Southeast Asia,2010,
+Togo,Africa,2010,
+Trinidad and Tobago,Central America,2010,0.7353
+Tunisia,Africa,2010,0.6266
+Turkey,West Asia,2010,0.5876
+Uganda,Africa,2010,0.7169
+Ukraine,Europe,2010,0.6869
+United Arab Emirates,West Asia,2010,0.6397
+United Kingdom,Europe,2010,0.746
+United States,North America,2010,0.7411
+Uruguay,South America,2010,0.6897
+Vanuatu,Oceania,2010,
+Venezuela,South America,2010,0.6863
+Vietnam,Southeast Asia,2010,0.6776
+Yemen,West Asia,2010,0.4603
+Zambia,Africa,2010,0.6293
+Zimbabwe,Africa,2010,0.6574
+Afghanistan,South Asia,2009,
+Albania,Europe,2009,0.6601
+Algeria,Africa,2009,0.6119
+Angola,Africa,2009,0.6353
+Argentina,South America,2009,0.7211
+Armenia,West Asia,2009,0.6619
+Australia,Oceania,2009,0.7282
+Austria,Europe,2009,0.7031
+Azerbaijan,West Asia,2009,0.6626
+Bahamas,Central America,2009,0.7179
+Bahrain,West Asia,2009,0.6136
+Bangladesh,South Asia,2009,0.6526
+Barbados,Central America,2009,0.7236
+Belarus,Europe,2009,
+Belgium,Europe,2009,0.7165
+Belize,Central America,2009,0.6636
+Benin,Africa,2009,0.5643
+Bhutan,South Asia,2009,
+Bolivia,South America,2009,0.6693
+Bosnia and Herzegovina,Europe,2009,
+Botswana,Africa,2009,0.7071
+Brazil,South America,2009,0.6695
+Brunei Darussalam,Southeast Asia,2009,0.6524
+Bulgaria,Europe,2009,0.7072
+Burkina Faso,Africa,2009,0.6081
+Burundi,Africa,2009,
+Cambodia,Southeast Asia,2009,0.641
+Cameroon,Africa,2009,0.6108
+Canada,North America,2009,0.7196
+Cape Verde,Africa,2009,
+Chad,Africa,2009,0.5417
+Chile,South America,2009,0.6884
+China,East Asia,2009,0.6907
+Colombia,South America,2009,0.6939
+Comoros,Africa,2009,
+Costa Rica,Central America,2009,0.718
+Côte d'Ivoire,Africa,2009,
+Croatia,Europe,2009,0.6944
+Cuba,Central America,2009,0.7176
+Cyprus,West Asia,2009,0.6706
+Czech Republic,Europe,2009,0.6789
+Democratic Republic of the Congo,Africa,2009,
+Denmark,Europe,2009,0.7628
+Dominican Republic,Central America,2009,0.6859
+Ecuador,South America,2009,0.722
+Egypt,Africa,2009,0.5862
+El Salvador,Central America,2009,0.6939
+Estonia,Europe,2009,0.7094
+Eswatini,Africa,2009,
+Ethiopia,Africa,2009,0.5948
+Fiji,Oceania,2009,0.6414
+Finland,Europe,2009,0.8252
+France,Europe,2009,0.7331
+"Gambia, The",Africa,2009,0.6752
+Georgia,West Asia,2009,0.668
+Germany,Europe,2009,0.7449
+Ghana,Africa,2009,0.6704
+Greece,Europe,2009,0.6662
+Guatemala,Central America,2009,0.6209
+Guinea,Africa,2009,
+Guyana,South America,2009,0.7108
+Honduras,Central America,2009,0.6893
+Hungary,Europe,2009,0.6879
+Iceland,Europe,2009,0.8276
+India,South Asia,2009,0.6151
+Indonesia,Southeast Asia,2009,0.658
+Iran,West Asia,2009,0.5839
+Iraq,West Asia,2009,
+Ireland,Europe,2009,0.7597
+Israel,West Asia,2009,0.7019
+Italy,Europe,2009,0.6798
+Jamaica,Central America,2009,0.7013
+Japan,East Asia,2009,0.6447
+Jordan,West Asia,2009,0.6182
+Kazakhstan,Central Asia,2009,0.7013
+Kenya,Africa,2009,0.6512
+"Korea, Rep.",East Asia,2009,0.6146
+Kuwait,West Asia,2009,0.6356
+Kyrgyz Republic,Central Asia,2009,0.7058
+Laos,Southeast Asia,2009,
+Latvia,Europe,2009,0.7416
+Lebanon,West Asia,2009,
+Lesotho,Africa,2009,0.7495
+Liberia,Africa,2009,
+Lithuania,Europe,2009,0.7175
+Luxembourg,Europe,2009,0.6889
+North Macedonia,Europe,2009,0.695
+Madagascar,Africa,2009,0.6732
+Malawi,Africa,2009,0.6738
+Malaysia,Southeast Asia,2009,0.6467
+Maldives,South Asia,2009,0.6482
+Mali,Africa,2009,0.586
+Malta,Europe,2009,0.6635
+Mauritania,Africa,2009,0.6103
+Mauritius,Africa,2009,0.6513
+Mexico,North America,2009,0.6503
+Moldova,Europe,2009,0.7104
+Mongolia,East Asia,2009,0.7221
+Montenegro,Europe,2009,
+Morocco,Africa,2009,0.5926
+Mozambique,Africa,2009,0.7195
+Myanmar,Southeast Asia,2009,
+Namibia,Africa,2009,0.7167
+Nepal,South Asia,2009,0.6213
+Netherlands,Europe,2009,0.749
+New Zealand,Oceania,2009,0.788
+Nicaragua,Central America,2009,0.7002
+Niger,Africa,2009,
+Nigeria,Africa,2009,0.628
+Norway,Europe,2009,0.8227
+Oman,West Asia,2009,0.5938
+Pakistan,South Asia,2009,0.5458
+Panama,Central America,2009,0.7024
+Papua New Guinea,Oceania,2009,
+Paraguay,South America,2009,0.6868
+Peru,South America,2009,0.7024
+Philippines,Southeast Asia,2009,0.7579
+Poland,Europe,2009,0.6998
+Portugal,Europe,2009,0.7013
+Qatar,West Asia,2009,0.5907
+Romania,Europe,2009,0.6805
+Russia,Europe,2009,0.6987
+Rwanda,Africa,2009,
+Saudi Arabia,West Asia,2009,0.5651
+Senegal,Africa,2009,0.6427
+Serbia,Europe,2009,
+Sierra Leone,Africa,2009,
+Singapore,Southeast Asia,2009,0.6664
+Slovakia,Europe,2009,0.6845
+Slovenia,Europe,2009,0.6982
+South Africa,Africa,2009,0.7709
+Spain,Europe,2009,0.7345
+Sri Lanka,South Asia,2009,0.7402
+Suriname,South America,2009,0.6726
+Sweden,Europe,2009,0.8139
+Switzerland,Europe,2009,0.7426
+Syria,West Asia,2009,0.6072
+Tajikistan,Central Asia,2009,0.6661
+Tanzania,Africa,2009,0.6797
+Thailand,Southeast Asia,2009,0.6907
+Timor-Leste,Southeast Asia,2009,
+Togo,Africa,2009,
+Trinidad and Tobago,Central America,2009,0.7298
+Tunisia,Africa,2009,0.6233
+Turkey,West Asia,2009,0.5828
+Uganda,Africa,2009,0.7067
+Ukraine,Europe,2009,0.6896
+United Arab Emirates,West Asia,2009,0.6198
+United Kingdom,Europe,2009,0.7402
+United States,North America,2009,0.7173
+Uruguay,South America,2009,0.6936
+Vanuatu,Oceania,2009,
+Venezuela,South America,2009,0.6839
+Vietnam,Southeast Asia,2009,0.6802
+Yemen,West Asia,2009,0.4609
+Zambia,Africa,2009,0.631
+Zimbabwe,Africa,2009,0.6518
+Afghanistan,South Asia,2008,
+Albania,Europe,2008,0.6591
+Algeria,Africa,2008,0.6111
+Angola,Africa,2008,0.6032
+Argentina,South America,2008,0.7209
+Armenia,West Asia,2008,0.6677
+Australia,Oceania,2008,0.7241
+Austria,Europe,2008,0.7153
+Azerbaijan,West Asia,2008,0.6856
+Bahamas,Central America,2008,
+Bahrain,West Asia,2008,0.5927
+Bangladesh,South Asia,2008,0.6531
+Barbados,Central America,2008,0.7188
+Belarus,Europe,2008,
+Belgium,Europe,2008,0.7163
+Belize,Central America,2008,0.661
+Benin,Africa,2008,0.5582
+Bhutan,South Asia,2008,
+Bolivia,South America,2008,0.6667
+Bosnia and Herzegovina,Europe,2008,
+Botswana,Africa,2008,0.6839
+Brazil,South America,2008,0.6737
+Brunei Darussalam,Southeast Asia,2008,0.6392
+Bulgaria,Europe,2008,0.7077
+Burkina Faso,Africa,2008,0.6029
+Burundi,Africa,2008,
+Cambodia,Southeast Asia,2008,0.6469
+Cameroon,Africa,2008,0.6017
+Canada,North America,2008,0.7136
+Cape Verde,Africa,2008,
+Chad,Africa,2008,0.529
+Chile,South America,2008,0.6818
+China,East Asia,2008,0.6878
+Colombia,South America,2008,0.6944
+Comoros,Africa,2008,
+Costa Rica,Central America,2008,0.7111
+Côte d'Ivoire,Africa,2008,
+Croatia,Europe,2008,0.6967
+Cuba,Central America,2008,0.7195
+Cyprus,West Asia,2008,0.6694
+Czech Republic,Europe,2008,0.677
+Democratic Republic of the Congo,Africa,2008,
+Denmark,Europe,2008,0.7538
+Dominican Republic,Central America,2008,0.6744
+Ecuador,South America,2008,0.7091
+Egypt,Africa,2008,0.5832
+El Salvador,Central America,2008,0.6875
+Estonia,Europe,2008,0.7076
+Eswatini,Africa,2008,
+Ethiopia,Africa,2008,0.5867
+Fiji,Oceania,2008,
+Finland,Europe,2008,0.8195
+France,Europe,2008,0.7341
+"Gambia, The",Africa,2008,0.6622
+Georgia,West Asia,2008,0.6654
+Germany,Europe,2008,0.7394
+Ghana,Africa,2008,0.6679
+Greece,Europe,2008,0.6727
+Guatemala,Central America,2008,0.6072
+Guinea,Africa,2008,
+Guyana,South America,2008,
+Honduras,Central America,2008,0.696
+Hungary,Europe,2008,0.6867
+Iceland,Europe,2008,0.7999
+India,South Asia,2008,0.606
+Indonesia,Southeast Asia,2008,0.6473
+Iran,West Asia,2008,0.6021
+Iraq,West Asia,2008,
+Ireland,Europe,2008,0.7518
+Israel,West Asia,2008,0.69
+Italy,Europe,2008,0.6788
+Jamaica,Central America,2008,0.698
+Japan,East Asia,2008,0.6434
+Jordan,West Asia,2008,0.6275
+Kazakhstan,Central Asia,2008,0.6976
+Kenya,Africa,2008,0.6547
+"Korea, Rep.",East Asia,2008,0.6154
+Kuwait,West Asia,2008,0.6358
+Kyrgyz Republic,Central Asia,2008,0.7045
+Laos,Southeast Asia,2008,
+Latvia,Europe,2008,0.7397
+Lebanon,West Asia,2008,
+Lesotho,Africa,2008,0.732
+Liberia,Africa,2008,
+Lithuania,Europe,2008,0.7222
+Luxembourg,Europe,2008,0.6802
+North Macedonia,Europe,2008,0.6914
+Madagascar,Africa,2008,0.6736
+Malawi,Africa,2008,0.6664
+Malaysia,Southeast Asia,2008,0.6442
+Maldives,South Asia,2008,0.6501
+Mali,Africa,2008,0.6117
+Malta,Europe,2008,0.6634
+Mauritania,Africa,2008,0.6117
+Mauritius,Africa,2008,0.6466
+Mexico,North America,2008,0.6441
+Moldova,Europe,2008,0.7244
+Mongolia,East Asia,2008,0.7049
+Montenegro,Europe,2008,
+Morocco,Africa,2008,0.5757
+Mozambique,Africa,2008,0.7266
+Myanmar,Southeast Asia,2008,
+Namibia,Africa,2008,0.7141
+Nepal,South Asia,2008,0.5942
+Netherlands,Europe,2008,0.7399
+New Zealand,Oceania,2008,0.7859
+Nicaragua,Central America,2008,0.6747
+Niger,Africa,2008,
+Nigeria,Africa,2008,0.6339
+Norway,Europe,2008,0.8239
+Oman,West Asia,2008,0.596
+Pakistan,South Asia,2008,0.5549
+Panama,Central America,2008,0.7095
+Papua New Guinea,Oceania,2008,
+Paraguay,South America,2008,0.6379
+Peru,South America,2008,0.6959
+Philippines,Southeast Asia,2008,0.7568
+Poland,Europe,2008,0.6951
+Portugal,Europe,2008,0.7051
+Qatar,West Asia,2008,0.5948
+Romania,Europe,2008,0.6763
+Russia,Europe,2008,0.6994
+Rwanda,Africa,2008,
+Saudi Arabia,West Asia,2008,0.5537
+Senegal,Africa,2008,
+Serbia,Europe,2008,
+Sierra Leone,Africa,2008,
+Singapore,Southeast Asia,2008,0.6625
+Slovakia,Europe,2008,0.6824
+Slovenia,Europe,2008,0.6937
+South Africa,Africa,2008,0.7232
+Spain,Europe,2008,0.7281
+Sri Lanka,South Asia,2008,0.7371
+Suriname,South America,2008,0.6674
+Sweden,Europe,2008,0.8139
+Switzerland,Europe,2008,0.736
+Syria,West Asia,2008,0.6181
+Tajikistan,Central Asia,2008,0.6541
+Tanzania,Africa,2008,0.7068
+Thailand,Southeast Asia,2008,0.6917
+Timor-Leste,Southeast Asia,2008,
+Togo,Africa,2008,
+Trinidad and Tobago,Central America,2008,0.7245
+Tunisia,Africa,2008,0.6295
+Turkey,West Asia,2008,0.5853
+Uganda,Africa,2008,0.6981
+Ukraine,Europe,2008,0.6856
+United Arab Emirates,West Asia,2008,0.622
+United Kingdom,Europe,2008,0.7366
+United States,North America,2008,0.7179
+Uruguay,South America,2008,0.6907
+Vanuatu,Oceania,2008,
+Venezuela,South America,2008,0.6875
+Vietnam,Southeast Asia,2008,0.6778
+Yemen,West Asia,2008,0.4664
+Zambia,Africa,2008,0.6205
+Zimbabwe,Africa,2008,0.6485
+Afghanistan,South Asia,2007,
+Albania,Europe,2007,0.6685
+Algeria,Africa,2007,0.6068
+Angola,Africa,2007,0.6034
+Argentina,South America,2007,0.6982
+Armenia,West Asia,2007,0.6651
+Australia,Oceania,2007,0.7204
+Austria,Europe,2007,0.706
+Azerbaijan,West Asia,2007,0.6781
+Bahamas,Central America,2007,
+Bahrain,West Asia,2007,0.5931
+Bangladesh,South Asia,2007,0.6314
+Barbados,Central America,2007,
+Belarus,Europe,2007,
+Belgium,Europe,2007,0.7198
+Belize,Central America,2007,0.6426
+Benin,Africa,2007,0.5656
+Bhutan,South Asia,2007,
+Bolivia,South America,2007,0.6574
+Bosnia and Herzegovina,Europe,2007,
+Botswana,Africa,2007,0.6797
+Brazil,South America,2007,0.6637
+Brunei Darussalam,Southeast Asia,2007,
+Bulgaria,Europe,2007,0.7085
+Burkina Faso,Africa,2007,0.5912
+Burundi,Africa,2007,
+Cambodia,Southeast Asia,2007,0.6353
+Cameroon,Africa,2007,0.5919
+Canada,North America,2007,0.7198
+Cape Verde,Africa,2007,
+Chad,Africa,2007,0.5381
+Chile,South America,2007,0.6482
+China,East Asia,2007,0.6643
+Colombia,South America,2007,0.709
+Comoros,Africa,2007,
+Costa Rica,Central America,2007,0.7014
+Côte d'Ivoire,Africa,2007,
+Croatia,Europe,2007,0.721
+Cuba,Central America,2007,0.7169
+Cyprus,West Asia,2007,0.6522
+Czech Republic,Europe,2007,0.6718
+Democratic Republic of the Congo,Africa,2007,
+Denmark,Europe,2007,0.7519
+Dominican Republic,Central America,2007,0.6705
+Ecuador,South America,2007,0.6881
+Egypt,Africa,2007,0.5809
+El Salvador,Central America,2007,0.6853
+Estonia,Europe,2007,0.7008
+Eswatini,Africa,2007,
+Ethiopia,Africa,2007,0.5991
+Fiji,Oceania,2007,
+Finland,Europe,2007,0.8044
+France,Europe,2007,0.6824
+"Gambia, The",Africa,2007,0.6421
+Georgia,West Asia,2007,0.6665
+Germany,Europe,2007,0.7618
+Ghana,Africa,2007,0.6725
+Greece,Europe,2007,0.6648
+Guatemala,Central America,2007,0.6144
+Guinea,Africa,2007,
+Guyana,South America,2007,
+Honduras,Central America,2007,0.6661
+Hungary,Europe,2007,0.6731
+Iceland,Europe,2007,0.7836
+India,South Asia,2007,0.5936
+Indonesia,Southeast Asia,2007,0.655
+Iran,West Asia,2007,0.5903
+Iraq,West Asia,2007,
+Ireland,Europe,2007,0.7457
+Israel,West Asia,2007,0.6965
+Italy,Europe,2007,0.6498
+Jamaica,Central America,2007,0.6925
+Japan,East Asia,2007,0.6455
+Jordan,West Asia,2007,0.6203
+Kazakhstan,Central Asia,2007,0.6983
+Kenya,Africa,2007,0.6508
+"Korea, Rep.",East Asia,2007,0.6409
+Kuwait,West Asia,2007,0.6409
+Kyrgyz Republic,Central Asia,2007,0.6653
+Laos,Southeast Asia,2007,
+Latvia,Europe,2007,0.7333
+Lebanon,West Asia,2007,
+Lesotho,Africa,2007,0.7078
+Liberia,Africa,2007,
+Lithuania,Europe,2007,0.7234
+Luxembourg,Europe,2007,0.6786
+North Macedonia,Europe,2007,0.6967
+Madagascar,Africa,2007,0.6461
+Malawi,Africa,2007,0.648
+Malaysia,Southeast Asia,2007,0.6444
+Maldives,South Asia,2007,0.635
+Mali,Africa,2007,0.6019
+Malta,Europe,2007,0.6615
+Mauritania,Africa,2007,0.6022
+Mauritius,Africa,2007,0.6487
+Mexico,North America,2007,0.6441
+Moldova,Europe,2007,0.7172
+Mongolia,East Asia,2007,0.6731
+Montenegro,Europe,2007,
+Morocco,Africa,2007,0.5676
+Mozambique,Africa,2007,0.6883
+Myanmar,Southeast Asia,2007,
+Namibia,Africa,2007,0.7012
+Nepal,South Asia,2007,0.5575
+Netherlands,Europe,2007,0.7383
+New Zealand,Oceania,2007,0.7649
+Nicaragua,Central America,2007,0.6458
+Niger,Africa,2007,
+Nigeria,Africa,2007,0.6122
+Norway,Europe,2007,0.8059
+Oman,West Asia,2007,0.5903
+Pakistan,South Asia,2007,0.5509
+Panama,Central America,2007,0.6954
+Papua New Guinea,Oceania,2007,
+Paraguay,South America,2007,0.6659
+Peru,South America,2007,0.6624
+Philippines,Southeast Asia,2007,0.7629
+Poland,Europe,2007,0.6756
+Portugal,Europe,2007,0.6959
+Qatar,West Asia,2007,0.6041
+Romania,Europe,2007,0.6859
+Russia,Europe,2007,0.6866
+Rwanda,Africa,2007,
+Saudi Arabia,West Asia,2007,0.5647
+Senegal,Africa,2007,
+Serbia,Europe,2007,
+Sierra Leone,Africa,2007,
+Singapore,Southeast Asia,2007,0.6609
+Slovakia,Europe,2007,0.6797
+Slovenia,Europe,2007,0.6842
+South Africa,Africa,2007,0.7194
+Spain,Europe,2007,0.7444
+Sri Lanka,South Asia,2007,0.723
+Suriname,South America,2007,0.6794
+Sweden,Europe,2007,0.8146
+Switzerland,Europe,2007,0.6924
+Syria,West Asia,2007,0.6216
+Tajikistan,Central Asia,2007,0.6578
+Tanzania,Africa,2007,0.6969
+Thailand,Southeast Asia,2007,0.6815
+Timor-Leste,Southeast Asia,2007,
+Togo,Africa,2007,
+Trinidad and Tobago,Central America,2007,0.6859
+Tunisia,Africa,2007,0.6283
+Turkey,West Asia,2007,0.5768
+Uganda,Africa,2007,0.6833
+Ukraine,Europe,2007,0.679
+United Arab Emirates,West Asia,2007,0.6184
+United Kingdom,Europe,2007,0.7441
+United States,North America,2007,0.7002
+Uruguay,South America,2007,0.6608
+Vanuatu,Oceania,2007,
+Venezuela,South America,2007,0.6797
+Vietnam,Southeast Asia,2007,0.6889
+Yemen,West Asia,2007,0.451
+Zambia,Africa,2007,0.6288
+Zimbabwe,Africa,2007,0.6464
+Afghanistan,South Asia,2006,
+Albania,Europe,2006,0.6607
+Algeria,Africa,2006,0.6018
+Angola,Africa,2006,0.6039
+Argentina,South America,2006,0.6829
+Armenia,West Asia,2006,
+Australia,Oceania,2006,0.7163
+Austria,Europe,2006,0.6986
+Azerbaijan,West Asia,2006,
+Bahamas,Central America,2006,
+Bahrain,West Asia,2006,0.5894
+Bangladesh,South Asia,2006,0.627
+Barbados,Central America,2006,
+Belarus,Europe,2006,
+Belgium,Europe,2006,0.7078
+Belize,Central America,2006,
+Benin,Africa,2006,0.578
+Bhutan,South Asia,2006,
+Bolivia,South America,2006,0.6335
+Bosnia and Herzegovina,Europe,2006,
+Botswana,Africa,2006,0.6897
+Brazil,South America,2006,0.6543
+Brunei Darussalam,Southeast Asia,2006,
+Bulgaria,Europe,2006,0.687
+Burkina Faso,Africa,2006,0.5854
+Burundi,Africa,2006,
+Cambodia,Southeast Asia,2006,0.6291
+Cameroon,Africa,2006,0.5865
+Canada,North America,2006,0.7165
+Cape Verde,Africa,2006,
+Chad,Africa,2006,0.5247
+Chile,South America,2006,0.6455
+China,East Asia,2006,0.6561
+Colombia,South America,2006,0.7049
+Comoros,Africa,2006,
+Costa Rica,Central America,2006,0.6936
+Côte d'Ivoire,Africa,2006,
+Croatia,Europe,2006,0.7145
+Cuba,Central America,2006,
+Cyprus,West Asia,2006,0.643
+Czech Republic,Europe,2006,0.6712
+Democratic Republic of the Congo,Africa,2006,
+Denmark,Europe,2006,0.7462
+Dominican Republic,Central America,2006,0.6639
+Ecuador,South America,2006,0.6433
+Egypt,Africa,2006,0.5786
+El Salvador,Central America,2006,0.6837
+Estonia,Europe,2006,0.6944
+Eswatini,Africa,2006,
+Ethiopia,Africa,2006,0.5946
+Fiji,Oceania,2006,
+Finland,Europe,2006,0.7958
+France,Europe,2006,0.652
+"Gambia, The",Africa,2006,0.6448
+Georgia,West Asia,2006,0.67
+Germany,Europe,2006,0.7524
+Ghana,Africa,2006,0.6653
+Greece,Europe,2006,0.654
+Guatemala,Central America,2006,0.6067
+Guinea,Africa,2006,
+Guyana,South America,2006,
+Honduras,Central America,2006,0.6483
+Hungary,Europe,2006,0.6698
+Iceland,Europe,2006,0.7813
+India,South Asia,2006,0.6011
+Indonesia,Southeast Asia,2006,0.6541
+Iran,West Asia,2006,0.5803
+Iraq,West Asia,2006,
+Ireland,Europe,2006,0.7335
+Israel,West Asia,2006,0.6889
+Italy,Europe,2006,0.6456
+Jamaica,Central America,2006,0.7014
+Japan,East Asia,2006,0.6447
+Jordan,West Asia,2006,0.6109
+Kazakhstan,Central Asia,2006,0.6928
+Kenya,Africa,2006,0.6486
+"Korea, Rep.",East Asia,2006,0.6157
+Kuwait,West Asia,2006,0.6341
+Kyrgyz Republic,Central Asia,2006,0.6742
+Laos,Southeast Asia,2006,
+Latvia,Europe,2006,0.7091
+Lebanon,West Asia,2006,
+Lesotho,Africa,2006,0.6807
+Liberia,Africa,2006,
+Lithuania,Europe,2006,0.7077
+Luxembourg,Europe,2006,0.6671
+North Macedonia,Europe,2006,0.6983
+Madagascar,Africa,2006,0.6385
+Malawi,Africa,2006,0.6437
+Malaysia,Southeast Asia,2006,0.6509
+Maldives,South Asia,2006,
+Mali,Africa,2006,0.5996
+Malta,Europe,2006,0.6518
+Mauritania,Africa,2006,0.5835
+Mauritius,Africa,2006,0.6328
+Mexico,North America,2006,0.6462
+Moldova,Europe,2006,0.7128
+Mongolia,East Asia,2006,0.6821
+Montenegro,Europe,2006,
+Morocco,Africa,2006,0.5827
+Mozambique,Africa,2006,
+Myanmar,Southeast Asia,2006,
+Namibia,Africa,2006,0.6864
+Nepal,South Asia,2006,0.5478
+Netherlands,Europe,2006,0.725
+New Zealand,Oceania,2006,0.7509
+Nicaragua,Central America,2006,0.6566
+Niger,Africa,2006,
+Nigeria,Africa,2006,0.6104
+Norway,Europe,2006,0.7994
+Oman,West Asia,2006,
+Pakistan,South Asia,2006,0.5434
+Panama,Central America,2006,0.6935
+Papua New Guinea,Oceania,2006,
+Paraguay,South America,2006,0.6556
+Peru,South America,2006,0.6619
+Philippines,Southeast Asia,2006,0.7516
+Poland,Europe,2006,0.6802
+Portugal,Europe,2006,0.6922
+Qatar,West Asia,2006,
+Romania,Europe,2006,0.6797
+Russia,Europe,2006,0.677
+Rwanda,Africa,2006,
+Saudi Arabia,West Asia,2006,0.5242
+Senegal,Africa,2006,
+Serbia,Europe,2006,
+Sierra Leone,Africa,2006,
+Singapore,Southeast Asia,2006,0.655
+Slovakia,Europe,2006,0.6757
+Slovenia,Europe,2006,0.6745
+South Africa,Africa,2006,0.7125
+Spain,Europe,2006,0.7319
+Sri Lanka,South Asia,2006,0.7199
+Suriname,South America,2006,
+Sweden,Europe,2006,0.8133
+Switzerland,Europe,2006,0.6997
+Syria,West Asia,2006,
+Tajikistan,Central Asia,2006,
+Tanzania,Africa,2006,0.7038
+Thailand,Southeast Asia,2006,0.6831
+Timor-Leste,Southeast Asia,2006,
+Togo,Africa,2006,
+Trinidad and Tobago,Central America,2006,0.6797
+Tunisia,Africa,2006,0.6288
+Turkey,West Asia,2006,0.585
+Uganda,Africa,2006,0.6797
+Ukraine,Europe,2006,0.6797
+United Arab Emirates,West Asia,2006,0.5919
+United Kingdom,Europe,2006,0.7365
+United States,North America,2006,0.7042
+Uruguay,South America,2006,0.6549
+Vanuatu,Oceania,2006,
+Venezuela,South America,2006,0.6664
+Vietnam,Southeast Asia,2006,
+Yemen,West Asia,2006,0.4595
+Zambia,Africa,2006,0.636
+Zimbabwe,Africa,2006,0.6461
